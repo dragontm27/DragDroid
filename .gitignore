@@ -1,21 +1,49 @@
-# Original firmware - keep local
+# Original Samsung firmware - keep local
 original/
 
-# Large system images and compressed copies
-working/system/
+# Local working files and extracted firmware components
+working/
+
+# Large system images and archives
 *.img
 *.raw
 *.zst
 *.tar.md5
 
-# Device-specific bootloader and kernel binaries
-working/boot/kernel.bin
-working/analysis/bootloader/sboot.bin
-
-# Large proprietary GPU binary
-working/analysis/graphics/mali/libGLES_mali.so
-
 # Temporary files
 *.tmp
 *.log
 __pycache__/
+
+# Gradle files
+.gradle/
+build/
+.kotlin/
+
+# Local Android SDK configuration
+local.properties
+
+# Android Studio generated files
+captures/
+.externalNativeBuild/
+.cxx/
+*.aab
+*.apk
+output-metadata.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+
+# Android profiling
+*.hprof
