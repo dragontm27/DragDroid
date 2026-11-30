@@ -1,0 +1,21 @@
+# Original firmware - keep local
+original/
+
+# Large system images and compressed copies
+working/system/
+*.img
+*.raw
+*.zst
+*.tar.md5
+
+# Device-specific bootloader and kernel binaries
+working/boot/kernel.bin
+working/analysis/bootloader/sboot.bin
+
+# Large proprietary GPU binary
+working/analysis/graphics/mali/libGLES_mali.so
+
+# Temporary files
+*.tmp
+*.log
+__pycache__/

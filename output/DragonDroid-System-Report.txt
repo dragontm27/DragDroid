@@ -1,0 +1,1511 @@
+DRAGONDROID SYSTEM ANALYSIS REPORT
+Generated: 2026-11-29T23:22:49.564378
+Image: /root/DragonDroid-ROM/working/system/system.raw
+Image size: 4508876800 bytes
+
+
+========================================================================
+SYSTEM BUILD PROPERTIES
+========================================================================
+ro.build.id=MMB29K
+ro.build.display.id=MMB29K.G930FXXU1BPLB
+ro.build.version.incremental=G930FXXU1BPLB
+ro.build.version.sdk=23
+ro.build.version.preview_sdk=0
+ro.build.version.codename=REL
+ro.build.version.all_codenames=REL
+ro.build.version.release=6.0.1
+ro.build.version.security_patch=2016-12-01
+ro.build.version.base_os=
+ro.build.date=Thu Dec 15 11:30:52 KST 2016
+ro.build.date.utc=1481769052
+ro.build.type=user
+ro.build.user=dpi
+ro.build.host=SWHD7406
+ro.build.tags=release-keys
+ro.build.flavor=heroltexx-user
+ro.product.model=SM-G930F
+ro.product.brand=samsung
+ro.product.name=heroltexx
+ro.product.device=herolte
+ro.product.board=universal8890
+ro.product.cpu.abi=arm64-v8a
+ro.product.cpu.abilist=arm64-v8a,armeabi-v7a,armeabi
+ro.product.cpu.abilist32=armeabi-v7a,armeabi
+ro.product.cpu.abilist64=arm64-v8a
+ro.product.manufacturer=samsung
+ro.product.locale=en-GB
+ro.board.platform=exynos5
+ro.build.product=herolte
+ro.build.description=heroltexx-user 6.0.1 MMB29K G930FXXU1BPLB release-keys
+ro.build.fingerprint=samsung/heroltexx/herolte:6.0.1/MMB29K/G930FXXU1BPLB:user/release-keys
+ro.build.characteristics=phone
+ro.build.PDA=G930FXXU1BPLB
+ro.build.hidden_ver=G930FXXU1BPLB
+ro.build.changelist=9689434
+ro.build.official.release=true
+ro.sf.lcd_density=640
+ro.arch=exynos8890
+ro.kernel.qemu.gles=1
+ro.opengles.version=196609
+ro.sf.lcd_density=480
+ro.securestorage.support=true
+ro.product.first_api_level=23
+ro.build.scafe.version=2016A
+ro.build.scafe.size=short
+ro.build.scafe.shot=single
+ro.build.scafe.cream=white
+ro.hardware.keystore=mdfpp
+ro.build.selinux=1
+ro.kernel.qemu=0
+ro.build.version.sdl=2301
+
+
+========================================================================
+DIRECTORY /lib/hw
+========================================================================
+2287   40755 (2)      0      0    4096 31-Dec-2008 15:00 .
+   2275   40755 (2)      0      0   16384 31-Dec-2008 15:00 ..
+   2288  100644 (1)      0      0   30348 31-Dec-2008 15:00 audio.a2dp.default.so
+   2289  100644 (1)      0      0   22144 31-Dec-2008 15:00 audio.blea.default.so
+   2290  100644 (1)      0      0   22144 31-Dec-2008 15:00 audio.playback_record.default.so
+   2291  100644 (1)      0      0   18048 31-Dec-2008 15:00 audio.primary.default.so
+   2292  100644 (1)      0      0   18048 31-Dec-2008 15:00 audio.primary.goldfish.so
+   2293  100644 (1)      0      0   119884 31-Dec-2008 15:00 audio.primary.universal8890.so
+   2294  100644 (1)      0      0   34484 31-Dec-2008 15:00 audio.r_submix.default.so
+   2295  100644 (1)      0      0   26260 31-Dec-2008 15:00 audio.tms.default.so
+   2296  100644 (1)      0      0   30336 31-Dec-2008 15:00 audio.usb.default.so
+   2297  100644 (1)      0      0   96048 31-Dec-2008 15:00 audio_policy.default.so
+   2298  100644 (1)      0      0   1809948 31-Dec-2008 15:00 bluetooth.default.so
+   2299  100644 (1)      0      0   38852 31-Dec-2008 15:00 camera.exynos5.so
+   2300  100644 (1)      0      0   13820 31-Dec-2008 15:00 camera.goldfish.jpeg.so
+   2301  100644 (1)      0      0   211272 31-Dec-2008 15:00 camera.goldfish.so
+   2302  100644 (1)      0      0   26528 31-Dec-2008 15:00 camera.universal8890.so
+   2303  100644 (1)      0      0   22196 31-Dec-2008 15:00 cellgeofence.default.so
+   2304  100644 (1)      0      0   13952 31-Dec-2008 15:00 fingerprint.default.so
+   2305  100644 (1)      0      0   22208 31-Dec-2008 15:00 gatekeeper.exynos8890.so
+   2306  100644 (1)      0      0   18048 31-Dec-2008 15:00 gps.goldfish.so
+   2307  100644 (1)      0      0   22476 31-Dec-2008 15:00 gralloc.default.so
+   2308  100644 (1)      0      0   26576 31-Dec-2008 15:00 gralloc.exynos5.so
+   2309  100644 (1)      0      0   30336 31-Dec-2008 15:00 hwcomposer.exynos5.so
+   2310  100644 (1)      0      0   13872 31-Dec-2008 15:00 keystore.default.so
+   2311  100644 (1)      0      0   34432 31-Dec-2008 15:00 keystore.exynos8890.so
+   2312  100644 (1)      0      0   13912 31-Dec-2008 15:00 keystore.mdfpp.so
+   2313  100644 (1)      0      0   18048 31-Dec-2008 15:00 lights.goldfish.so
+   2314  100644 (1)      0      0   13952 31-Dec-2008 15:00 local_time.default.so
+   2315  100644 (1)      0      0   18076 31-Dec-2008 15:00 memtrack.exynos5.so
+   2316  100644 (1)      0      0   67200 31-Dec-2008 15:00 nfc_nci.universal8890.so
+   2317  100644 (1)      0      0   13964 31-Dec-2008 15:00 power.default.so
+   2318  100644 (1)      0      0   18068 31-Dec-2008 15:00 power.exynos5.so
+   2319  100644 (1)      0      0   13964 31-Dec-2008 15:00 power.goldfish.so
+   2320  100644 (1)      0      0   26296 31-Dec-2008 15:00 sensorhubs.universal8890.so
+   2321  100644 (1)      0      0   22152 31-Dec-2008 15:00 sensors.goldfish.so
+   2322  100644 (1)      0      0   22152 31-Dec-2008 15:00 sensors.ranchu.so
+   2323  100644 (1)      0      0   97840 31-Dec-2008 15:00 sensors.universal8890.so
+   2324  100644 (1)      0      0   13952 31-Dec-2008 15:00 vibrator.default.so
+   2325  100644 (1)      0      0   13952 31-Dec-2008 15:00 vibrator.goldfish.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /lib64/hw
+========================================================================
+2925   40755 (2)      0      0    4096 31-Dec-2008 15:00 .
+   2914   40755 (2)      0      0   16384 31-Dec-2008 15:00 ..
+   2926  100644 (1)      0      0   26528 31-Dec-2008 15:00 audio.a2dp.default.so
+   2927  100644 (1)      0      0   14216 31-Dec-2008 15:00 audio.playback_record.default.so
+   2928  100644 (1)      0      0   10120 31-Dec-2008 15:00 audio.primary.default.so
+   2929  100644 (1)      0      0   14216 31-Dec-2008 15:00 audio.primary.goldfish.so
+   2930  100644 (1)      0      0   38888 31-Dec-2008 15:00 audio.r_submix.default.so
+   2931  100644 (1)      0      0   42912 31-Dec-2008 15:00 audio.tms.default.so
+   2932  100644 (1)      0      0   34776 31-Dec-2008 15:00 audio.usb.default.so
+   2933  100644 (1)      0      0   129248 31-Dec-2008 15:00 audio_policy.default.so
+   2934  100644 (1)      0      0   47560 31-Dec-2008 15:00 camera.exynos5.so
+   2935  100644 (1)      0      0    9944 31-Dec-2008 15:00 camera.goldfish.jpeg.so
+   2936  100644 (1)      0      0   293848 31-Dec-2008 15:00 camera.goldfish.so
+   2937  100644 (1)      0      0   22928 31-Dec-2008 15:00 camera.universal8890.so
+   2938  100644 (1)      0      0   18392 31-Dec-2008 15:00 cellgeofence.default.so
+   2939  100644 (1)      0      0   10120 31-Dec-2008 15:00 fingerprint.default.so
+   2940  100644 (1)      0      0   149896 31-Dec-2008 15:00 flp.default.so
+   2941  100644 (1)      0      0   14288 31-Dec-2008 15:00 gatekeeper.exynos8890.so
+   2942  100644 (1)      0      0   228320 31-Dec-2008 15:00 gps.default.so
+   2943  100644 (1)      0      0   14296 31-Dec-2008 15:00 gps.goldfish.so
+   2944  100644 (1)      0      0   14656 31-Dec-2008 15:00 gralloc.default.so
+   2945  100644 (1)      0      0   22896 31-Dec-2008 15:00 gralloc.exynos5.so
+   2946  100644 (1)      0      0   30600 31-Dec-2008 15:00 hwcomposer.exynos5.so
+   2947  100644 (1)      0      0    5776 31-Dec-2008 15:00 keystore.default.so
+   2948  100644 (1)      0      0   38792 31-Dec-2008 15:00 keystore.exynos8890.so
+   2949  100644 (1)      0      0    5840 31-Dec-2008 15:00 keystore.mdfpp.so
+   2950  100644 (1)      0      0   10120 31-Dec-2008 15:00 lights.goldfish.so
+   2951  100644 (1)      0      0    6024 31-Dec-2008 15:00 local_time.default.so
+   2952  100644 (1)      0      0   10176 31-Dec-2008 15:00 memtrack.exynos5.so
+   2953  100644 (1)      0      0   88024 31-Dec-2008 15:00 nfc_nci.universal8890.so
+   2954  100644 (1)      0      0    6048 31-Dec-2008 15:00 power.default.so
+   2955  100644 (1)      0      0   10184 31-Dec-2008 15:00 power.exynos5.so
+   2956  100644 (1)      0      0   10144 31-Dec-2008 15:00 power.goldfish.so
+   2957  100644 (1)      0      0   26592 31-Dec-2008 15:00 sensorhubs.universal8890.so
+   2958  100644 (1)      0      0   14312 31-Dec-2008 15:00 sensors.goldfish.so
+   2959  100644 (1)      0      0   14312 31-Dec-2008 15:00 sensors.ranchu.so
+   2960  100644 (1)      0      0   127672 31-Dec-2008 15:00 sensors.universal8890.so
+   2961  100644 (1)      0      0   10120 31-Dec-2008 15:00 vibrator.default.so
+   2962  100644 (1)      0      0    6024 31-Dec-2008 15:00 vibrator.goldfish.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /vendor/lib/hw
+========================================================================
+4876   40755 (2)      0   2000    4096 31-Dec-2008 15:00 .
+   4873   40755 (2)      0   2000    4096 31-Dec-2008 15:00 ..
+   4877  120644 (7)      0      0      31 15-Dec-2016 03:22 vulkan.exynos5.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /vendor/lib64/hw
+========================================================================
+4893   40755 (2)      0   2000    4096 31-Dec-2008 15:00 .
+   4890   40755 (2)      0   2000    4096 31-Dec-2008 15:00 ..
+   4894  120644 (7)      0      0      33 15-Dec-2016 03:22 vulkan.exynos5.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /lib/egl
+========================================================================
+2284   40755 (2)      0      0    4096 31-Dec-2008 15:00 .
+   2275   40755 (2)      0      0   16384 31-Dec-2008 15:00 ..
+   2285  100644 (1)      0      0       9 31-Dec-2008 15:00 egl.cfg
+   2286  100644 (1)      0      0   104040 31-Dec-2008 15:00 libGLES_android.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /lib64/egl
+========================================================================
+2923   40755 (2)      0      0    4096 31-Dec-2008 15:00 .
+   2914   40755 (2)      0      0   16384 31-Dec-2008 15:00 ..
+   2924  100644 (1)      0      0   132904 31-Dec-2008 15:00 libGLES_android.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /vendor/lib/egl
+========================================================================
+4874   40755 (2)      0   2000    4096 31-Dec-2008 15:00 .
+   4873   40755 (2)      0   2000    4096 31-Dec-2008 15:00 ..
+   4875  100644 (1)      0      0   25306204 31-Dec-2008 15:00 libGLES_mali.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /vendor/lib64/egl
+========================================================================
+4891   40755 (2)      0   2000    4096 31-Dec-2008 15:00 .
+   4890   40755 (2)      0   2000    4096 31-Dec-2008 15:00 ..
+   4892  100644 (1)      0      0   26448384 31-Dec-2008 15:00 libGLES_mali.so
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /etc/permissions
+========================================================================
+1356   40755 (2)      0      0    8192 31-Dec-2008 15:00 .
+   1254   40755 (2)      0      0    4096 15-Dec-2016 03:22 ..
+   1357  100644 (1)      0      0     136 31-Dec-2008 15:00 allshare_library.xml
+   1358  100644 (1)      0      0    1052 31-Dec-2008 15:00 android.hardware.camera.flash-autofocus.xml
+   1359  100644 (1)      0      0     877 31-Dec-2008 15:00 android.hardware.camera.front.xml
+   1360  100644 (1)      0      0    1045 31-Dec-2008 15:00 android.hardware.camera.full.xml
+   1361  100644 (1)      0      0     912 31-Dec-2008 15:00 android.hardware.camera.raw.xml
+   1362  100644 (1)      0      0     877 31-Dec-2008 15:00 android.hardware.camera.xml
+   1363  100644 (1)      0      0     834 31-Dec-2008 15:00 android.hardware.ethernet.xml
+   1364  100644 (1)      0      0     834 31-Dec-2008 15:00 android.hardware.fingerprint.xml
+   1365  100644 (1)      0      0     942 31-Dec-2008 15:00 android.hardware.location.gps.xml
+   1366  100644 (1)      0      0     840 31-Dec-2008 15:00 android.hardware.nfc.hce.xml
+   1367  100644 (1)      0      0     873 31-Dec-2008 15:00 android.hardware.nfc.xml
+   1368  100644 (1)      0      0     824 31-Dec-2008 15:00 android.hardware.sensor.accelerometer.xml
+   1369  100644 (1)      0      0     806 31-Dec-2008 15:00 android.hardware.sensor.barometer.xml
+   1370  100644 (1)      0      0     804 31-Dec-2008 15:00 android.hardware.sensor.compass.xml
+   1371  100644 (1)      0      0     806 31-Dec-2008 15:00 android.hardware.sensor.gyroscope.xml
+   1372  100644 (1)      0      0     822 31-Dec-2008 15:00 android.hardware.sensor.heartrate.xml
+   1373  100644 (1)      0      0     814 31-Dec-2008 15:00 android.hardware.sensor.hifi_sensors.xml
+   1374  100644 (1)      0      0     816 31-Dec-2008 15:00 android.hardware.sensor.light.xml
+   1375  100644 (1)      0      0     815 31-Dec-2008 15:00 android.hardware.sensor.proximity.xml
+   1376  100644 (1)      0      0     818 31-Dec-2008 15:00 android.hardware.sensor.stepcounter.xml
+   1377  100644 (1)      0      0     811 31-Dec-2008 15:00 android.hardware.sensor.stepdetector.xml
+   1378  100644 (1)      0      0     881 31-Dec-2008 15:00 android.hardware.telephony.gsm.xml
+   1379  100644 (1)      0      0    1144 31-Dec-2008 15:00 android.hardware.touchscreen.multitouch.jazzhand.xml
+   1380  100644 (1)      0      0     975 31-Dec-2008 15:00 android.hardware.usb.accessory.xml
+   1381  100644 (1)      0      0     868 31-Dec-2008 15:00 android.hardware.usb.host.xml
+   1382  100644 (1)      0      0     843 31-Dec-2008 15:00 android.hardware.wifi.direct.xml
+   1383  100644 (1)      0      0     829 31-Dec-2008 15:00 android.hardware.wifi.xml
+   1384  100644 (1)      0      0    1050 31-Dec-2008 15:00 android.software.live_wallpaper.xml
+   1385  100644 (1)      0      0     745 31-Dec-2008 15:00 android.software.midi.xml
+   1386  100644 (1)      0      0     880 31-Dec-2008 15:00 android.software.sip.voip.xml
+   1387  100644 (1)      0      0     828 31-Dec-2008 15:00 android.software.sip.xml
+   1388  100644 (1)      0      0     753 31-Dec-2008 15:00 android.software.verified_boot.xml
+   1389  100644 (1)      0      0     748 31-Dec-2008 15:00 android.software.webview.xml
+   1390  100644 (1)      0      0     828 31-Dec-2008 15:00 com.android.location.provider.xml
+   1391  100644 (1)      0      0     828 31-Dec-2008 15:00 com.android.media.remotedisplay.xml
+   1392  100644 (1)      0      0     820 31-Dec-2008 15:00 com.android.mediadrm.signer.xml
+   1393  100644 (1)      0      0     810 31-Dec-2008 15:00 com.android.nfc_extras.xml
+   1394  100644 (1)      0      0     795 31-Dec-2008 15:00 com.broadcom.bt.xml
+   1395  100644 (1)      0      0     154 31-Dec-2008 15:00 com.broadcom.nfc.xml
+   1396  100644 (1)      0      0     194 31-Dec-2008 15:00 com.dsi.ant.antradio_library.xml
+   1397  100644 (1)      0      0     816 31-Dec-2008 15:00 com.google.android.maps.xml
+   1398  100644 (1)      0      0     835 31-Dec-2008 15:00 com.google.android.media.effects.xml
+   1399  100644 (1)      0      0     808 31-Dec-2008 15:00 com.gsma.services.nfc.xml
+   1400  100644 (1)      0      0     165 31-Dec-2008 15:00 com.ipsec.client.xml
+   1401  100644 (1)      0      0     792 31-Dec-2008 15:00 com.publicnfc.xml
+   1402  100644 (1)      0      0      86 31-Dec-2008 15:00 com.samsung.android.feature.sdl.xml
+   1403  100644 (1)      0      0     822 31-Dec-2008 15:00 com.samsung.android.nfc.mpos.xml
+   1404  100644 (1)      0      0     130 31-Dec-2008 15:00 com.samsung.android.sdk.camera.ipx.xml
+   1405  100644 (1)      0      0     142 31-Dec-2008 15:00 com.samsung.android.sdk.camera.processor.dof.xml
+   1406  100644 (1)      0      0     143 31-Dec-2008 15:00 com.samsung.android.sdk.camera.processor.effect.xml
+   1407  100644 (1)      0      0     140 31-Dec-2008 15:00 com.samsung.android.sdk.camera.processor.hdr.xml
+   1408  100644 (1)      0      0     140 31-Dec-2008 15:00 com.samsung.android.sdk.camera.processor.lls.xml
+   1409  100644 (1)      0      0     145 31-Dec-2008 15:00 com.samsung.android.sdk.camera.processor.panorama.xml
+   1410  100644 (1)      0      0     136 31-Dec-2008 15:00 com.samsung.android.sdk.camera.processor.xml
+   1411  100644 (1)      0      0     157 31-Dec-2008 15:00 com.samsung.bbc.xml
+   1412  100644 (1)      0      0     169 31-Dec-2008 15:00 com.samsung.device.xml
+   1413  100644 (1)      0      0     750 31-Dec-2008 15:00 com.samsung.feature.hmt.xml
+   1414  100644 (1)      0      0     798 31-Dec-2008 15:00 com.samsung.feature.mirrorlink_fw_level3.xml
+   1415  100644 (1)      0      0     837 31-Dec-2008 15:00 com.samsung.feature.virtualscreen.xml
+   1416  100644 (1)      0      0     806 31-Dec-2008 15:00 com.sec.android.app.minimode.xml
+   1417  100644 (1)      0      0     812 31-Dec-2008 15:00 com.sec.android.app.multiwindow.xml
+   1418  100644 (1)      0      0     122 31-Dec-2008 15:00 com.sec.android.secimaging.xml
+   1419  100644 (1)      0      0     132 31-Dec-2008 15:00 com.sec.android.smartface.smart_stay.xml
+   1420  100644 (1)      0      0     784 31-Dec-2008 15:00 com.sec.dcm.xml
+   1421  100644 (1)      0      0     792 31-Dec-2008 15:00 com.sec.esecomm.xml
+   1422  100644 (1)      0      0     798 31-Dec-2008 15:00 com.sec.feature.barcode_emulator.xml
+   1423  100644 (1)      0      0     786 31-Dec-2008 15:00 com.sec.feature.call_vt_support.xml
+   1424  100644 (1)      0      0     836 31-Dec-2008 15:00 com.sec.feature.cover.clearcover.xml
+   1425  100644 (1)      0      0     834 31-Dec-2008 15:00 com.sec.feature.cover.flip.xml
+   1426  100644 (1)      0      0     181 31-Dec-2008 15:00 com.sec.feature.cover.nfc_authentication.xml
+   1427  100644 (1)      0      0     757 31-Dec-2008 15:00 com.sec.feature.cover.nfcledcover.xml
+   1428  100644 (1)      0      0     835 31-Dec-2008 15:00 com.sec.feature.cover.sview.xml
+   1429  100644 (1)      0      0     769 31-Dec-2008 15:00 com.sec.feature.cover.sviewcover_level4.xml
+   1430  100644 (1)      0      0     155 31-Dec-2008 15:00 com.sec.feature.findo.xml
+   1431  100644 (1)      0      0     183 31-Dec-2008 15:00 com.sec.feature.fingerprint_manager_service.xml
+   1432  100644 (1)      0      0     832 31-Dec-2008 15:00 com.sec.feature.minimode.xml
+   1433  100644 (1)      0      0     812 31-Dec-2008 15:00 com.sec.feature.motionrecognition_service.xml
+   1434  100644 (1)      0      0     844 31-Dec-2008 15:00 com.sec.feature.multiwindow.commonui.xml
+   1435  100644 (1)      0      0     845 31-Dec-2008 15:00 com.sec.feature.multiwindow.freestyle.xml
+   1436  100644 (1)      0      0     851 31-Dec-2008 15:00 com.sec.feature.multiwindow.freestylelaunch.xml
+   1437  100644 (1)      0      0     849 31-Dec-2008 15:00 com.sec.feature.multiwindow.minimizeanimation.xml
+   1438  100644 (1)      0      0     769 31-Dec-2008 15:00 com.sec.feature.multiwindow.multiinstance.xml
+   1439  100644 (1)      0      0     853 31-Dec-2008 15:00 com.sec.feature.multiwindow.multiwindowlaunch.xml
+   1440  100644 (1)      0      0     841 31-Dec-2008 15:00 com.sec.feature.multiwindow.phone.xml
+   1441  100644 (1)      0      0     864 31-Dec-2008 15:00 com.sec.feature.multiwindow.recentui.xml
+   1442  100644 (1)      0      0     847 31-Dec-2008 15:00 com.sec.feature.multiwindow.scalewindow.xml
+   1443  100644 (1)      0      0     877 31-Dec-2008 15:00 com.sec.feature.multiwindow.selective1orientation.xml
+   1444  100644 (1)      0      0     848 31-Dec-2008 15:00 com.sec.feature.multiwindow.simplificationui.xml
+   1445  100644 (1)      0      0     847 31-Dec-2008 15:00 com.sec.feature.multiwindow.styletransition.xml
+   1446  100644 (1)      0      0     835 31-Dec-2008 15:00 com.sec.feature.multiwindow.xml
+   1447  100644 (1)      0      0     802 31-Dec-2008 15:00 com.sec.feature.nsflp.xml
+   1448  100644 (1)      0      0     803 31-Dec-2008 15:00 com.sec.feature.overlaymagnifier.xml
+   1449  100644 (1)      0      0     175 31-Dec-2008 15:00 com.sec.feature.secretmode_service.xml
+   1450  100644 (1)      0      0     836 31-Dec-2008 15:00 com.sec.feature.sensorhub_level14.xml
+   1451  100644 (1)      0      0     805 31-Dec-2008 15:00 com.sec.feature.slocation_level3.xml
+   1452  100644 (1)      0      0     749 31-Dec-2008 15:00 com.sec.feature.snote.xml
+   1453  100644 (1)      0      0     782 31-Dec-2008 15:00 com.sec.feature.spo2.xml
+   1454  100644 (1)      0      0     801 31-Dec-2008 15:00 com.sec.feature.wfd_support.xml
+   1455  100644 (1)      0      0     804 31-Dec-2008 15:00 com.sec.smartcard.auth.xml
+   1456  100644 (1)      0      0    3982 31-Dec-2008 15:00 handheld_core_hardware.xml
+   1457  100644 (1)      0      0     214 31-Dec-2008 15:00 imsmanager_library.xml
+   1458  100644 (1)      0      0     144 31-Dec-2008 15:00 msgwrapper_library.xml
+   1459  100644 (1)      0      0     824 31-Dec-2008 15:00 org.simalliance.openmobileapi.xml
+   1460  100644 (1)      0      0    8404 31-Dec-2008 15:00 platform.xml
+   1461  100644 (1)      0      0     141 31-Dec-2008 15:00 rcsopenapi_library.xml
+   1462  100644 (1)      0      0     138 31-Dec-2008 15:00 sagearpolicymanager.xml
+   1463  100644 (1)      0      0     131 31-Dec-2008 15:00 saiv.xml
+   1464  100644 (1)      0      0     155 31-Dec-2008 15:00 scamera_sdk_util.xml
+   1465  100644 (1)      0      0     145 31-Dec-2008 15:00 scrollpause.xml
+   1466  100644 (1)      0      0    1106 31-Dec-2008 15:00 sec_edm.xml
+   1467  100644 (1)      0      0     145 31-Dec-2008 15:00 sec_feature.xml
+   1468  100644 (1)      0      0     145 31-Dec-2008 15:00 sec_hardware_library.xml
+   1469  100644 (1)      0      0     747 31-Dec-2008 15:00 sec_mdm.xml
+   1470  100644 (1)      0      0     160 31-Dec-2008 15:00 sec_platform_library.xml
+   1471  100644 (1)      0      0     141 31-Dec-2008 15:00 seccamera.xml
+   1472  100644 (1)      0      0     141 31-Dec-2008 15:00 secimaging.xml
+   1473  100644 (1)      0      0     149 31-Dec-2008 15:00 seclvbmanager.xml
+   1474  100644 (1)      0      0     155 31-Dec-2008 15:00 secmediarecorder.xml
+   1475  100644 (1)      0      0     141 31-Dec-2008 15:00 secvision.xml
+   1476  100644 (1)      0      0     151 31-Dec-2008 15:00 secvisualeffect.xml
+   1477  100644 (1)      0      0     126 31-Dec-2008 15:00 sgi_library.xml
+   1478  100644 (1)      0      0      39 31-Dec-2008 15:00 shealth_sw_pedometer_paused.xml
+   1479  100644 (1)      0      0     137 31-Dec-2008 15:00 simageis.xml
+   1480  100644 (1)      0      0     153 31-Dec-2008 15:00 slinkntsmanager.xml
+   1481  100644 (1)      0      0     134 31-Dec-2008 15:00 smat_library.xml
+   1482  100644 (1)      0      0     147 31-Dec-2008 15:00 stayrotation.xml
+   1483  100644 (1)      0      0     127 31-Dec-2008 15:00 sws.xml
+   1484  100644 (1)      0      0     140 31-Dec-2008 15:00 touchwiz.xml
+   1485  100644 (1)      0      0     153 31-Dec-2008 15:00 vtmanager_library.xml
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+DIRECTORY /vendor/etc
+========================================================================
+4706   40755 (2)      0   2000    4096 31-Dec-2008 15:00 .
+   4705   40755 (2)      0   2000    4096 31-Dec-2008 15:00 ..
+   4707   40755 (2)      0   2000    4096 31-Dec-2008 15:00 nxp
+
+debugfs 1.47.2 (1-Jan-2025)
+
+
+========================================================================
+RAMDISK DEFAULT PROPERTIES
+========================================================================
+#
+# ADDITIONAL_DEFAULT_PROPERTIES
+#
+telephony.lteOnCdmaDevice=0
+rild.libpath=/system/lib64/libsec-ril.so
+rild.libpath2=/system/lib64/libsec-ril-dsds.so
+persist.security.ams.enforcing=3
+ro.secure=1
+ro.allow.mock.location=0
+ro.debuggable=0
+ro.adb.secure=1
+persist.sys.usb.config=mtp
+ro.zygote=zygote64_32
+dalvik.vm.image-dex2oat-Xms=64m
+dalvik.vm.image-dex2oat-Xmx=64m
+dalvik.vm.dex2oat-Xms=64m
+dalvik.vm.dex2oat-Xmx=512m
+ro.dalvik.vm.native.bridge=0
+debug.atrace.tags.enableflags=0
+#
+# BOOTIMAGE_BUILD_PROPERTIES
+#
+ro.bootimage.build.date=Thu Dec 15 11:35:08 KST 2016
+ro.bootimage.build.date.utc=1481769308
+ro.bootimage.build.fingerprint=samsung/heroltexx/herolte:6.0.1/MMB29K/G930FXXU1BPLB:user/test-keys
+
+
+========================================================================
+RAMDISK HARDWARE REFERENCES
+========================================================================
+init.goldfish.rc:34:     start goldfish-logcat
+init.goldfish.rc:35:     start goldfish-setup
+init.goldfish.rc:57:         mount_all /fstab.goldfish
+init.goldfish.rc:59: service goldfish-setup /system/etc/init.goldfish.sh
+init.goldfish.rc:86: service goldfish-logcat /system/bin/logcat -Q
+init.ranchu.rc:2:     mount_all /fstab.ranchu
+init.ranchu.rc:15:     symlink /dev/goldfish_pipe /dev/android_pipe
+init.ranchu.rc:16:     symlink /dev/goldfish_pipe /dev/qemu_pipe
+init.ranchu.rc:35:     symlink /system/lib64/hw/gralloc.default.aosp.so /system/lib64/hw/gralloc.default.so
+init.rc:9: import /init.${ro.hardware}.rc
+init.samsungexynos8890.rc:1: import init.samsungexynos8890.usb.rc
+init.samsungexynos8890.rc:7: import init.exynos8890_fac.rc
+init.samsungexynos8890.rc:261:     chown system system /sys/module/cpuidle_exynos64/parameters/enable_mask
+init.samsungexynos8890.rc:319:     mount_all /fstab.samsungexynos8890
+init.samsungexynos8890.rc:732:     mount_all /fstab.samsungexynos8890.fwup
+ueventd.goldfish.rc:4: /dev/goldfish_pipe        0666   system     system
+ueventd.ranchu.rc:3: /dev/goldfish_pipe        0666   system     system
+ueventd.samsungexynos8890.rc:4: /dev/exynos-mem           0660   system     graphics
+
+
+========================================================================
+SYSTEM HAL LOADER REFERENCES
+========================================================================
+2275   40755 (2)      0      0   16384 31-Dec-2008 15:00 .
+      2   40755 (2)      0      0    4096  1-Jan-1970 00:00 ..
+   2276  100644 (1)      0      0    1660 31-Dec-2008 15:00 crtbegin_so.o
+   2277  100644 (1)      0      0     620 31-Dec-2008 15:00 crtend_so.o
+   2278   40755 (2)      0      0    4096 31-Dec-2008 15:00 drm
+   2282  100644 (1)      0      0   13820 31-Dec-2008 15:00 dts_fbo_textureextraction.so
+   2283  100644 (1)      0      0   17916 31-Dec-2008 15:00 dts_libskia_interface.so
+   2284   40755 (2)      0      0    4096 31-Dec-2008 15:00 egl
+   2287   40755 (2)      0      0    4096 31-Dec-2008 15:00 hw
+   2326   40755 (2)      0      0    4096 31-Dec-2008 15:00 jack
+   2333  100644 (1)      0      0   529928 31-Dec-2008 15:00 libAstcEnc.so
+   2334  100644 (1)      0      0   543816 31-Dec-2008 15:00 libAutoEnhance.so
+   2335  100644 (1)      0      0   38072 31-Dec-2008 15:00 libBLEencodeA.so
+   2336  100644 (1)      0      0   18756 31-Dec-2008 15:00 libCMLads.so
+   2337  100644 (1)      0      0   337272 31-Dec-2008 15:00 libCreateSceneMap.so
+   2338  100644 (1)      0      0   13548 31-Dec-2008 15:00 libCryptionkey.so
+   2339  100644 (1)      0      0   13436 31-Dec-2008 15:00 libDMCImageMatting.so
+   2340  100644 (1)      0      0   562636 31-Dec-2008 15:00 libDualShotMattingCoreLIB.so
+   2341  100644 (1)      0      0   461264 31-Dec-2008 15:00 libEGL.so
+   2342  100644 (1)      0      0   17916 31-Dec-2008 15:00 libETC1.so
+   2343  100644 (1)      0      0   42596 31-Dec-2008 15:00 libExynosHWCService.so
+   2344  100644 (1)      0      0   80248 31-Dec-2008 15:00 libExynosOMX_Core.so
+   2345  100644 (1)      0      0   22016 31-Dec-2008 15:00 libExynosOMX_Resourcemanager.so
+   2346  100644 (1)      0      0   214584 31-Dec-2008 15:00 libFFTEm.so
+   2347  100644 (1)      0      0   21700 31-Dec-2008 15:00 libFood.so
+   2348  100644 (1)      0      0   460256 31-Dec-2008 15:00 libGLES_trace.so
+   2349  100644 (1)      0      0   42596 31-Dec-2008 15:00 libGLESv1_CM.so
+   2350  100644 (1)      0      0   67172 31-Dec-2008 15:00 libGLESv2.so
+   2351  120644 (7)      0      0      12 15-Dec-2016 03:22 libGLESv3.so
+   2352  100644 (1)      0      0   378364 31-Dec-2008 15:00 libGpuKidsMode.so
+   2353  100644 (1)      0      0   2767272 31-Dec-2008 15:00 libHMT.so
+   2354  100644 (1)      0      0   100032 31-Dec-2008 15:00 libHighLightVideo.so
+   2355  100644 (1)      0      0   538260 31-Dec-2008 15:00 libInteractiveShotEngine.so
+   2356  100644 (1)      0      0   10919476 31-Dec-2008 15:00 libLLVM.so
+   2357  100644 (1)      0      0   99504 31-Dec-2008 15:00 libMLDAP.so
+   2358  100644 (1)      0      0   2314728 31-Dec-2008 15:00 libMMFW_scone_stub.so
+   2359  100644 (1)      0      0   563020 31-Dec-2008 15:00 libMP4Writer_native.so
+   2360  100644 (1)      0      0   75372 31-Dec-2008 15:00 libMcClient.so
+   2361  100644 (1)      0      0   22012 31-Dec-2008 15:00 libMcRegistry.so
+   2362  100644 (1)      0      0   415376 31-Dec-2008 15:00 libMotionPanoramaEngine.so
+   2363  100644 (1)      0      0   144708 31-Dec-2008 15:00 libMotionPanoramaInterface.so
+   2364  100644 (1)      0      0   17528 31-Dec-2008 15:00 libMxmUVSensor-jni.so
+   2365  100644 (1)      0      0   8489628 31-Dec-2008 15:00 libOpenCv.so
+   2366  100644 (1)      0      0   17968 31-Dec-2008 15:00 libOpenMAXAL.so
+   2367  100644 (1)      0      0   17968 31-Dec-2008 15:00 libOpenSLES.so
+   2368  100644 (1)      0      0   885616 31-Dec-2008 15:00 libQjpeg.so
+   2369  100644 (1)      0      0   618728 31-Dec-2008 15:00 libQmageDecoder.so
+   2370  100644 (1)      0      0   13832 31-Dec-2008 15:00 libQualityWrapper_Wallpaper.so
+   2371  100644 (1)      0      0   264464 31-Dec-2008 15:00 libRS.so
+   2372  100644 (1)      0      0   235068 31-Dec-2008 15:00 libRSCpuRef.so
+   2373  100644 (1)      0      0   153136 31-Dec-2008 15:00 libRSDriver.so
+   2374  100644 (1)      0      0   128560 31-Dec-2008 15:00 libRScpp.so
+   2375  100644 (1)      0      0   13820 31-Dec-2008 15:00 libSEC_EGL.so
+   2376  100644 (1)      0      0   91336 31-Dec-2008 15:00 libSEF.so
+   2377  100644 (1)      0      0   17536 31-Dec-2008 15:00 libSEF4MP4.so
+   2378  100644 (1)      0      0   22212 31-Dec-2008 15:00 libSLinkNTSMngr_jni.so
+   2379  100644 (1)      0      0   21668 31-Dec-2008 15:00 libSRIBSE_Interface.so
+   2380  100644 (1)      0      0   488860 31-Dec-2008 15:00 libSRIBSE_Lib.so
+   2381  100644 (1)      0      0   4189116 31-Dec-2008 15:00 libSRIB_FocusShot.so
+   2382  100644 (1)      0      0   1633356 31-Dec-2008 15:00 libSRZoom_v2.so
+   2383  100644 (1)      0      0   17552 31-Dec-2008 15:00 libSaitRelightingInterface2.so
+   2384  100644 (1)      0      0   657012 31-Dec-2008 15:00 libSamsungPkcs11Wrapper.so
+   2385  100644 (1)      0      0   13820 31-Dec-2008 15:00 libSamsungPostProcess.so
+   2386  100644 (1)      0      0   13820 31-Dec-2008 15:00 libSamsungPostProcessConvertor.so
+   2387  100644 (1)      0      0   17928 31-Dec-2008 15:00 libSamsungPreProcess.so
+   2388  100644 (1)      0      0   17968 31-Dec-2008 15:00 libSecEDSVendorBase.so
+   2389  100644 (1)      0      0   22312 31-Dec-2008 15:00 libSecExternalDisplay_jni.so
+   2390  100644 (1)      0      0   22116 31-Dec-2008 15:00 libSecExternalDisplayinterface.so
+   2391  100644 (1)      0      0   46692 31-Dec-2008 15:00 libSecExternalDisplayservice.so
+   2392  100644 (1)      0      0   452096 31-Dec-2008 15:00 libSecMMCodec.so
+   2393  100644 (1)      0      0   124236 31-Dec-2008 15:00 libSecurityManagerNative.so
+   2394  100644 (1)      0      0   247708 31-Dec-2008 15:00 libSensoryBargeInEngine.so
+   2395  100644 (1)      0      0   38088 31-Dec-2008 15:00 libSisoCameraDistortionEffects.so
+   2396  100644 (1)      0      0   49464 31-Dec-2008 15:00 libSoundAlive_VSP_ver315b_arm.so
+   2397  100644 (1)      0      0   26160 31-Dec-2008 15:00 libSpotLight.so
+   2398  100644 (1)      0      0   22016 31-Dec-2008 15:00 libTui.so
+   2399  100644 (1)      0      0   26064 31-Dec-2008 15:00 lib_DNSe_EP_ver216c.so
+   2400  100644 (1)      0      0   36804 31-Dec-2008 15:00 lib_DNSe_NRSS_ver226.so
+   2401  100644 (1)      0      0   82692 31-Dec-2008 15:00 lib_SA_GoogleFX_ver124b.so
+   2402  100644 (1)      0      0   79132 31-Dec-2008 15:00 lib_SamsungRec_V05001.so
+   2403  100644 (1)      0      0   25804 31-Dec-2008 15:00 lib_SamsungVAD_v01009.so
+   2404  100644 (1)      0      0   44952 31-Dec-2008 15:00 lib_Samsung_Resampler.so
+   2405  100644 (1)      0      0   225104 31-Dec-2008 15:00 lib_SoundAlive_3DPosition_ver107.so
+   2406  100644 (1)      0      0   2771432 31-Dec-2008 15:00 lib_SoundAlive_3DRendering_ver102.so
+   2407  100644 (1)      0      0   194328 31-Dec-2008 15:00 lib_SoundAlive_AlbumArt_ver104.so
+   2408  100644 (1)      0      0   46760 31-Dec-2008 15:00 lib_SoundAlive_SRC192_ver205.so
+   2409  100644 (1)      0      0   23976 31-Dec-2008 15:00 lib_SoundAlive_SRC20k_ver100.so
+   2410  100644 (1)      0      0   968016 31-Dec-2008 15:00 lib_SoundAlive_play_plus_hal_ver126c.so
+   2411  100644 (1)      0      0   2048760 31-Dec-2008 15:00 lib_SoundAlive_play_plus_ver127a.so
+   2412  100644 (1)      0      0   107948 31-Dec-2008 15:00 lib_SoundBooster_hal_ver700.so
+   2413  100644 (1)      0      0   107904 31-Dec-2008 15:00 lib_SoundBooster_ver700.so
+   2414  100644 (1)      0      0   17916 31-Dec-2008 15:00 lib_soundaliveresampler.so
+   2415  100644 (1)      0      0   13820 31-Dec-2008 15:00 libabcfingr.so
+   2416  100644 (1)      0      0   18040 31-Dec-2008 15:00 libaccauthentication_jni.so
+   2417  100644 (1)      0      0   17928 31-Dec-2008 15:00 libanalytics.so
+   2418  100644 (1)      0      0   63076 31-Dec-2008 15:00 libandroid.so
+   2419  100644 (1)      0      0   949980 31-Dec-2008 15:00 libandroid_runtime.so
+   2420  100644 (1)      0      0   243568 31-Dec-2008 15:00 libandroid_servers.so
+   2421  100644 (1)      0      0   22940 31-Dec-2008 15:00 libandroid_ssrm.so
+   2422  100644 (1)      0      0   169596 31-Dec-2008 15:00 libandroidfw.so
+   2423  100644 (1)      0      0   144996 31-Dec-2008 15:00 libapa.so
+   2424  100644 (1)      0      0   87652 31-Dec-2008 15:00 libapa_client.so
+   2425  100644 (1)      0      0   30852 31-Dec-2008 15:00 libapa_control.so
+   2426  100644 (1)      0      0   38944 31-Dec-2008 15:00 libapa_jni.so
+   2427  100644 (1)      0      0   120420 31-Dec-2008 15:00 libapex.so
+   2428  100644 (1)      0      0   22132 31-Dec-2008 15:00 libapex_jni.so
+   2429  100644 (1)      0      0   42596 31-Dec-2008 15:00 libapexcmn.so
+   2430  100644 (1)      0      0   435936 31-Dec-2008 15:00 libarac.so
+   2431  100644 (1)      0      0   478316 31-Dec-2008 15:00 libarccamera.so
+   2432  100644 (1)      0      0   3075196 31-Dec-2008 15:00 libarcsoft_beautyface_engine.so
+   2433  100644 (1)      0      0   357820 31-Dec-2008 15:00 libarcsoft_beautyface_jni.so
+   2434  100644 (1)      0      0   484456 31-Dec-2008 15:00 libarcsoft_panorama_burstcapture.so
+   2435  100644 (1)      0      0   10172660 31-Dec-2008 15:00 libarcsoft_selfie_camera_lite.so
+   2436  100644 (1)      0      0   4396784 31-Dec-2008 15:00 libarcsoft_smartburst.so
+   2437  100644 (1)      0      0   50304 31-Dec-2008 15:00 libarcsoft_smartburst_sefmanager_jni.so
+   2438  100644 (1)      0      0   556888 31-Dec-2008 15:00 libarcsoft_smartburst_utils.so
+   2439  100644 (1)      0      0   5608960 31-Dec-2008 15:00 libarcsoft_wideselfie.so
+   2440  100644 (1)      0      0   3993216 31-Dec-2008 15:00 libart-compiler.so
+   2441  100644 (1)      0      0   5756292 31-Dec-2008 15:00 libart.so
+   2442  100644 (1)      0      0   1588024 31-Dec-2008 15:00 libasf_fileshare.so
+   2443  100644 (1)      0      0   1498212 31-Dec-2008 15:00 libasf_fileshareserver.so
+   2444  100644 (1)      0      0   1687120 31-Dec-2008 15:00 libasf_mediashare.so
+   2445  100644 (1)      0      0   596588 31-Dec-2008 15:00 libasound.so
+   2446  100644 (1)      0      0   1209428 31-Dec-2008 15:00 libatomcore.so
+   2447  100644 (1)      0      0   33944 31-Dec-2008 15:00 libatomjpeg.so
+   2448  100644 (1)      0      0   168452 31-Dec-2008 15:00 libatomjpeg_panorama_enc.so
+   2449  100644 (1)      0      0   17920 31-Dec-2008 15:00 libatparser.so
+   2450  100644 (1)      0      0   26160 31-Dec-2008 15:00 libaudio-ril.so
+   2451  100644 (1)      0      0   30628 31-Dec-2008 15:00 libaudioeffect_jni.so
+   2452  100644 (1)      0      0   432596 31-Dec-2008 15:00 libaudioflinger.so
+   2453  100644 (1)      0      0   91700 31-Dec-2008 15:00 libaudiopolicyenginedefault.so
+   2454  100644 (1)      0      0   13820 31-Dec-2008 15:00 libaudiopolicymanager.so
+   2455  100644 (1)      0      0   213072 31-Dec-2008 15:00 libaudiopolicymanagerdefault.so
+   2456  100644 (1)      0      0   67188 31-Dec-2008 15:00 libaudiopolicyservice.so
+   2457  100644 (1)      0      0   157232 31-Dec-2008 15:00 libaudioresampler.so
+   2458  100644 (1)      0      0   26144 31-Dec-2008 15:00 libaudioroute.so
+   2459  100644 (1)      0      0   26188 31-Dec-2008 15:00 libaudiosa.so
+   2460  100644 (1)      0      0   22064 31-Dec-2008 15:00 libaudiospdif.so
+   2461  100644 (1)      0      0   30204 31-Dec-2008 15:00 libaudioutils.so
+   2462  100644 (1)      0      0   38448 31-Dec-2008 15:00 libbacktrace.so
+   2463  100644 (1)      0      0   38504 31-Dec-2008 15:00 libbase.so
+   2464  100644 (1)      0      0   152960 31-Dec-2008 15:00 libbauthserver.so
+   2465  100644 (1)      0      0   50396 31-Dec-2008 15:00 libbauthtzcommon.so
+   2466  100644 (1)      0      0   366180 31-Dec-2008 15:00 libbcc.so
+   2467  100644 (1)      0      0   222820 31-Dec-2008 15:00 libbcinfo.so
+   2468  100644 (1)      0      0   181880 31-Dec-2008 15:00 libbinder.so
+   2469  100644 (1)      0      0   808444 31-Dec-2008 15:00 libblas.so
+   2470  100644 (1)      0      0   140216 31-Dec-2008 15:00 libbluetooth_jni.so
+   2471  100644 (1)      0      0   99644 31-Dec-2008 15:00 libblurdetection.so
+   2472  100644 (1)      0      0   17968 31-Dec-2008 15:00 libblurdetection_interface.so
+   2473  100644 (1)      0      0   54452 31-Dec-2008 15:00 libbrnn.so
+   2474  100644 (1)      0      0   17916 31-Dec-2008 15:00 libbrnne_jni.so
+   2475  100644 (1)      0      0   20148 31-Dec-2008 15:00 libbt-aptX-ARM-4.2.2.so
+   2476  100644 (1)      0      0   13900 31-Dec-2008 15:00 libbt-codec_aptx.so
+   2477  100644 (1)      0      0   13824 31-Dec-2008 15:00 libbt-codec_sshd.so
+   2478  100644 (1)      0      0   17920 31-Dec-2008 15:00 libbt-iopdb.so
+   2479  100644 (1)      0      0   17920 31-Dec-2008 15:00 libbt-iopdb_mod.so
+   2480  100644 (1)      0      0   30684 31-Dec-2008 15:00 libbt-vendor.so
+   2481  100644 (1)      0      0   575088 31-Dec-2008 15:00 libc++.so
+   2482  100644 (1)      0      0   678392 31-Dec-2008 15:00 libc.so
+   2483  100644 (1)      0      0   226924 31-Dec-2008 15:00 libcamera_client.so
+   2484  100644 (1)      0      0   36448 31-Dec-2008 15:00 libcamera_metadata.so
+   2485  100644 (1)      0      0   620216 31-Dec-2008 15:00 libcameraservice.so
+   2486  100644 (1)      0      0   26160 31-Dec-2008 15:00 libcameraservice_cameramodule.so
+   2487  100644 (1)      0      0   13820 31-Dec-2008 15:00 libcc_manager.so
+   2488  100644 (1)      0      0   241704 31-Dec-2008 15:00 libclcore.bc
+   2489  100644 (1)      0      0   257264 31-Dec-2008 15:00 libclcore_debug.bc
+   2490  100644 (1)      0      0   242232 31-Dec-2008 15:00 libclcore_neon.bc
+   2491  100644 (1)      0      0   26304 31-Dec-2008 15:00 libcodecdump.so
+   2492  100644 (1)      0      0   50788 31-Dec-2008 15:00 libcommon_time_client.so
+   2493  100644 (1)      0      0   536232 31-Dec-2008 15:00 libcommonpawrapper.so
+   2494  100644 (1)      0      0   34304 31-Dec-2008 15:00 libcompiler_rt.so
+   2495  100644 (1)      0      0   18000 31-Dec-2008 15:00 libcontrolcsc.so
+   2496  100644 (1)      0      0   72020 31-Dec-2008 15:00 libcordon.so
+   2497  100644 (1)      0      0   641072 31-Dec-2008 15:00 libcrypto-rename.so
+   2498  100644 (1)      0      0   759532 31-Dec-2008 15:00 libcrypto.so
+   2499  100644 (1)      0      0   30204 31-Dec-2008 15:00 libcsc.so
+   2500  100644 (1)      0      0   247424 31-Dec-2008 15:00 libcurl.so
+   2501  100644 (1)      0      0   63204 31-Dec-2008 15:00 libcutils.so
+   2502  100644 (1)      0      0   13820 31-Dec-2008 15:00 libdcm_adapter.so
+   2503  100644 (1)      0      0   17988 31-Dec-2008 15:00 libdcm_engine.so
+   2504  100644 (1)      0      0   75312 31-Dec-2008 15:00 libdisplay.so
+   2505  100644 (1)      0      0   21644 31-Dec-2008 15:00 libdk_native_client.so
+   2506  100644 (1)      0      0    9492 31-Dec-2008 15:00 libdl.so
+   2507  100644 (1)      0      0   51140 31-Dec-2008 15:00 libdlp_sdk.so
+   2508  100644 (1)      0      0   1607344 31-Dec-2008 15:00 libdmcDLFR.so
+   2509  100644 (1)      0      0   2390048 31-Dec-2008 15:00 libdmcFaceEngine.so
+   2510  100644 (1)      0      0   194544 31-Dec-2008 15:00 libdmcLMDEngine.so
+   2511  100644 (1)      0      0   211464 31-Dec-2008 15:00 libdmcMVFD.so
+   2512  100644 (1)      0      0   906672 31-Dec-2008 15:00 libdmcSmartDP.so
+   2513  100644 (1)      0      0   1017208 31-Dec-2008 15:00 libdmcSmartUX.so
+   2514  100644 (1)      0      0   145644 31-Dec-2008 15:00 libdmcfcEngine.so
+   2515  100644 (1)      0      0   22060 31-Dec-2008 15:00 libdprw.so
+   2516  100644 (1)      0      0   108132 31-Dec-2008 15:00 libdrmframework.so
+   2517  100644 (1)      0      0   34632 31-Dec-2008 15:00 libdrmframework_jni.so
+   2518  100644 (1)      0      0   30308 31-Dec-2008 15:00 libedmnativehelper.so
+   2519  100644 (1)      0      0   30292 31-Dec-2008 15:00 libedmnativehelperservice.so
+   2520  100644 (1)      0      0   17968 31-Dec-2008 15:00 libeffectpolicy.so
+   2521  100644 (1)      0      0   22064 31-Dec-2008 15:00 libeffects.so
+   2522  100644 (1)      0      0   17552 31-Dec-2008 15:00 libegis_fp_normal_sensor_test.so
+   2523  100644 (1)      0      0   37928 31-Dec-2008 15:00 libengmode.so
+   2524  100644 (1)      0      0   214728 31-Dec-2008 15:00 libepm.so
+   2525  100644 (1)      0      0   17916 31-Dec-2008 15:00 libesecomm_adapter.so
+   2526  100644 (1)      0      0   84976 31-Dec-2008 15:00 libexfat_utils.so
+   2527  100644 (1)      0      0   173564 31-Dec-2008 15:00 libexif.so
+   2528  100644 (1)      0      0   169468 31-Dec-2008 15:00 libexifa.so
+   2529  100644 (1)      0      0   87340 31-Dec-2008 15:00 libexpat.so
+   2530  100644 (1)      0      0   44860 31-Dec-2008 15:00 libext2_blkid.so
+   2531  100644 (1)      0      0   17920 31-Dec-2008 15:00 libext2_com_err.so
+   2532  100644 (1)      0      0   31064 31-Dec-2008 15:00 libext2_e2p.so
+   2533  100644 (1)      0      0   22020 31-Dec-2008 15:00 libext2_uuid.so
+   2534  100644 (1)      0      0   182324 31-Dec-2008 15:00 libext2fs.so
+   2535  100644 (1)      0      0   58880 31-Dec-2008 15:00 libext4_utils.so
+   2536  100644 (1)      0      0   1161792 31-Dec-2008 15:00 libexynoscamera.so
+   2537  100644 (1)      0      0   831840 31-Dec-2008 15:00 libexynoscamera3.so
+   2538  100644 (1)      0      0   42544 31-Dec-2008 15:00 libexynosgscaler.so
+   2539  100644 (1)      0      0   34372 31-Dec-2008 15:00 libexynosscaler.so
+   2540  100644 (1)      0      0   17968 31-Dec-2008 15:00 libexynosutils.so
+   2541  100644 (1)      0      0   30204 31-Dec-2008 15:00 libexynosv4l2.so
+   2542  100644 (1)      0      0   30208 31-Dec-2008 15:00 libfactoryutil.so
+   2543  100644 (1)      0      0   17536 31-Dec-2008 15:00 libfbcap.so
+   2544  100644 (1)      0      0   21656 31-Dec-2008 15:00 libfidoauthnr.so
+   2545  100644 (1)      0      0   124464 31-Dec-2008 15:00 libfilterfw.so
+   2546  100644 (1)      0      0   17916 31-Dec-2008 15:00 libfilterpack_imageproc.so
+   2547  100644 (1)      0      0   31048 31-Dec-2008 15:00 libfimg.so
+   2548  100644 (1)      0      0   17968 31-Dec-2008 15:00 libflashedlls_interface.so
+   2549  100644 (1)      0      0   199348 31-Dec-2008 15:00 libfluidsynth.so
+   2550  100644 (1)      0      0   402992 31-Dec-2008 15:00 libft2.so
+   2551  100644 (1)      0      0   30132 31-Dec-2008 15:00 libgabi++.so
+   2552  100644 (1)      0      0   22064 31-Dec-2008 15:00 libgatekeeper.so
+   2553  100644 (1)      0      0   190364 31-Dec-2008 15:00 libglib-2.0.so
+   2554  100644 (1)      0      0   22096 31-Dec-2008 15:00 libgthread-2.0.so
+   2555  100644 (1)      0      0   370468 31-Dec-2008 15:00 libgui.so
+   2556  100644 (1)      0      0   17916 31-Dec-2008 15:00 libhardware.so
+   2557  100644 (1)      0      0   34340 31-Dec-2008 15:00 libhardware_legacy.so
+   2558  100644 (1)      0      0   317024 31-Dec-2008 15:00 libharfbuzz_ng.so
+   2559  100644 (1)      0      0   58504 31-Dec-2008 15:00 libhdcp2.so
+   2560  100644 (1)      0      0   22064 31-Dec-2008 15:00 libhdmi.so
+   2561  100644 (1)      0      0   17968 31-Dec-2008 15:00 libhighlight_interface.so
+   2562  100644 (1)      0      0   50736 31-Dec-2008 15:00 libhwcutils.so
+   2563  100644 (1)      0      0   54896 31-Dec-2008 15:00 libhwjpeg.so
+   2564  100644 (1)      0      0   497984 31-Dec-2008 15:00 libhwui.so
+   2565  100644 (1)      0      0   1373816 31-Dec-2008 15:00 libhypermotion_core.so
+   2566  100644 (1)      0      0   17968 31-Dec-2008 15:00 libhypermotion_interface.so
+   2567  100644 (1)      0      0   1562532 31-Dec-2008 15:00 libicui18n.so
+   2568  100644 (1)      0      0   1185356 31-Dec-2008 15:00 libicuuc.so
+   2569  100644 (1)      0      0   3187964 31-Dec-2008 15:00 libimage_flashed_lls.so
+   2570  100644 (1)      0      0   4461828 31-Dec-2008 15:00 libimage_lls.so
+   2571  100644 (1)      0      0   67188 31-Dec-2008 15:00 libimagefilter.so
+   2572  100644 (1)      0      0   58980 31-Dec-2008 15:00 libimg_utils.so
+   2573  100644 (1)      0      0   124520 31-Dec-2008 15:00 libinput.so
+   2574  100644 (1)      0      0   308884 31-Dec-2008 15:00 libinputflinger.so
+   2575  100644 (1)      0      0   46640 31-Dec-2008 15:00 libinputservice.so
+   2576  100644 (1)      0      0   13820 31-Dec-2008 15:00 libion.so
+   2577  100644 (1)      0      0   13820 31-Dec-2008 15:00 libion_exynos.so
+   2578  100644 (1)      0      0   36416 31-Dec-2008 15:00 libiprouteutil.so
+   2579  100644 (1)      0      0   210556 31-Dec-2008 15:00 libjack.so
+   2580  100644 (1)      0      0   38424 31-Dec-2008 15:00 libjacklogger.so
+   2581  100644 (1)      0      0   505472 31-Dec-2008 15:00 libjackserver.so
+   2582  100644 (1)      0      0   75364 31-Dec-2008 15:00 libjackservice.so
+   2583  100644 (1)      0      0   63108 31-Dec-2008 15:00 libjackshm.so
+   2584  100644 (1)      0      0   58908 31-Dec-2008 15:00 libjansson.so
+   2585  100644 (1)      0      0   215988 31-Dec-2008 15:00 libjavacore.so
+   2586  100644 (1)      0      0   98748 31-Dec-2008 15:00 libjavacrypto.so
+   2587  100644 (1)      0      0   13860 31-Dec-2008 15:00 libjnigraphics.so
+   2588  100644 (1)      0      0   226812 31-Dec-2008 15:00 libjpeg.so
+   2589  100644 (1)      0      0   17968 31-Dec-2008 15:00 libjpegQtable_interface.so
+   2590  100644 (1)      0      0   22012 31-Dec-2008 15:00 libjpega.so
+   2591  100644 (1)      0      0   1897828 31-Dec-2008 15:00 libkerberos.so
+   2592  100644 (1)      0      0   104120 31-Dec-2008 15:00 libkeymaster1.so
+   2593  100644 (1)      0      0   83196 31-Dec-2008 15:00 libkeymaster_helper.so
+   2594  100644 (1)      0      0   22152 31-Dec-2008 15:00 libkeymaster_mdfpp.so
+   2595  100644 (1)      0      0   38448 31-Dec-2008 15:00 libkeymaster_messages.so
+   2596  100644 (1)      0      0   17916 31-Dec-2008 15:00 libkeystore-engine.so
+   2597  100644 (1)      0      0   54884 31-Dec-2008 15:00 libkeystore_binder.so
+   2598  100644 (1)      0      0   13820 31-Dec-2008 15:00 libkeyutils.so
+   2599  100644 (1)      0      0   46588 31-Dec-2008 15:00 libknox_encryption.so
+   2600  100644 (1)      0      0   30204 31-Dec-2008 15:00 libknox_km.so
+   2601  100644 (1)      0      0   17916 31-Dec-2008 15:00 libknox_legacy_ode_km.so
+   2602  100644 (1)      0      0   206820 31-Dec-2008 15:00 libknox_migration.so
+   2603  100644 (1)      0      0   13820 31-Dec-2008 15:00 libknoxvpnfdsender.so
+   2604  100644 (1)      0      0   87316 31-Dec-2008 15:00 libldc_core.so
+   2605  100644 (1)      0      0   17968 31-Dec-2008 15:00 libldc_interface.so
+   2606  100644 (1)      0      0   17968 31-Dec-2008 15:00 liblls_interface.so
+   2607  100644 (1)      0      0   30324 31-Dec-2008 15:00 liblog.so
+   2608  100644 (1)      0      0   17916 31-Dec-2008 15:00 liblogwrap.so
+   2609  100644 (1)      0      0   132824 31-Dec-2008 15:00 libm.so
+   2610  100644 (1)      0      0   112752 31-Dec-2008 15:00 libmctraster.so
+   2611  100644 (1)      0      0   34300 31-Dec-2008 15:00 libmdnssd.so
+   2612  100644 (1)      0      0   771684 31-Dec-2008 15:00 libmedia.so
+   2613  100644 (1)      0      0   295848 31-Dec-2008 15:00 libmedia_jni.so
+   2614  100644 (1)      0      0   26160 31-Dec-2008 15:00 libmedialogservice.so
+   2615  100644 (1)      0      0   50832 31-Dec-2008 15:00 libmediandk.so
+   2616  100644 (1)      0      0   845432 31-Dec-2008 15:00 libmediaplayerservice.so
+   2617  100644 (1)      0      0   34404 31-Dec-2008 15:00 libmediautils.so
+   2618  100644 (1)      0      0   13820 31-Dec-2008 15:00 libmemtrack.so
+   2619  100644 (1)      0      0   63076 31-Dec-2008 15:00 libminikin.so
+   2620  100644 (1)      0      0   13872 31-Dec-2008 15:00 libmpp.so
+   2621  100644 (1)      0      0   91696 31-Dec-2008 15:00 libmtp.so
+   2622  100644 (1)      0      0   322768 31-Dec-2008 15:00 libmtp_samsung.so
+   2623  100644 (1)      0      0   38496 31-Dec-2008 15:00 libmtp_samsung_jni.so
+   2624  100644 (1)      0      0   67692 31-Dec-2008 15:00 libmysound.so
+   2625  100644 (1)      0      0   17916 31-Dec-2008 15:00 libnativebridge.so
+   2626  100644 (1)      0      0   30204 31-Dec-2008 15:00 libnativehelper.so
+   2627  100644 (1)      0      0   38448 31-Dec-2008 15:00 libnbaio.so
+   2628  100644 (1)      0      0   17916 31-Dec-2008 15:00 libnetd_client.so
+   2629  100644 (1)      0      0   22016 31-Dec-2008 15:00 libnetlink.so
+   2630  100644 (1)      0      0   38404 31-Dec-2008 15:00 libnetutils.so
+   2631  100644 (1)      0      0   832080 31-Dec-2008 15:00 libnfc-nci.so
+   2632  100644 (1)      0      0   443172 31-Dec-2008 15:00 libnfc_nci_jni.so
+   2633  100644 (1)      0      0   77468 31-Dec-2008 15:00 libnl.so
+   2634  100644 (1)      0      0   13824 31-Dec-2008 15:00 libnvaccessor_fb.so
+   2635  100644 (1)      0      0   54428 31-Dec-2008 15:00 liboemcrypto.so
+   2636  100644 (1)      0      0   332896 31-Dec-2008 15:00 libomafldrm.so
+   2637  100644 (1)      0      0   17920 31-Dec-2008 15:00 libomission_avoidance.so
+   2638  100644 (1)      0      0   38396 31-Dec-2008 15:00 libopensslsmime.so
+   2639  100644 (1)      0      0   243196 31-Dec-2008 15:00 libopus.so
+   2640  100644 (1)      0      0   3264988 31-Dec-2008 15:00 libpac.so
+   2641  100644 (1)      0      0   91860 31-Dec-2008 15:00 libpadm.so
+   2642  100644 (1)      0      0   3296152 31-Dec-2008 15:00 libpalmMobileDetectorFull.so
+   2643  100644 (1)      0      0   75276 31-Dec-2008 15:00 libpcre.so
+   2644  100644 (1)      0      0   4322804 31-Dec-2008 15:00 libpdfium.so
+   2645  100644 (1)      0      0   22012 31-Dec-2008 15:00 libpersona.so
+   2646  100644 (1)      0      0   4635292 31-Dec-2008 15:00 libphotoeditorEngine.so
+   2647  100644 (1)      0      0   59556 31-Dec-2008 15:00 libphotoeditorUtil.so
+   2648  100644 (1)      0      0   142044 31-Dec-2008 15:00 libpixelflinger.so
+   2649  100644 (1)      0      0   1019828 31-Dec-2008 15:00 libplayready_v2.5.so
+   2650  100644 (1)      0      0   153084 31-Dec-2008 15:00 libpng.so
+   2651  100644 (1)      0      0   17924 31-Dec-2008 15:00 libpower.so
+   2652  100644 (1)      0      0   22116 31-Dec-2008 15:00 libpowermanager.so
+   2653  100644 (1)      0      0   22012 31-Dec-2008 15:00 libpreprocessing_nxp.so
+   2654  100644 (1)      0      0   17916 31-Dec-2008 15:00 libprocessgroup.so
+   2655  100644 (1)      0      0   579188 31-Dec-2008 15:00 libprotobuf-cpp-full.so
+   2656  100644 (1)      0      0   99956 31-Dec-2008 15:00 libprotobuf-cpp-lite.so
+   2657  100644 (1)      0      0   791124 31-Dec-2008 15:00 libqjpeg_secvision.so
+   2658  100644 (1)      0      0   963440 31-Dec-2008 15:00 libqjpegforphotoeditor.so
+   2659  100644 (1)      0      0   26108 31-Dec-2008 15:00 libquality.so
+   2660  100644 (1)      0      0   603860 31-Dec-2008 15:00 libquramagifencoderPE.so
+   2661  100644 (1)      0      0   603860 31-Dec-2008 15:00 libquramagifencoder_L.so
+   2662  100644 (1)      0      0   132392 31-Dec-2008 15:00 libquramimagecodec.so
+   2663  100644 (1)      0      0   33868 31-Dec-2008 15:00 libquramresize.so
+   2664  100644 (1)      0      0   50788 31-Dec-2008 15:00 libradio.so
+   2665  100644 (1)      0      0   13820 31-Dec-2008 15:00 libradio_metadata.so
+   2666  100644 (1)      0      0   58928 31-Dec-2008 15:00 libradioservice.so
+   2667  100644 (1)      0      0   38416 31-Dec-2008 15:00 libreference-ril.so
+   2668  100644 (1)      0      0   38500 31-Dec-2008 15:00 libremotedesktop_client.so
+   2669  100644 (1)      0      0   34352 31-Dec-2008 15:00 libremotedesktopservice.so
+   2670  100644 (1)      0      0   46640 31-Dec-2008 15:00 libresourcemanagerservice.so
+   2671  100644 (1)      0      0   82860 31-Dec-2008 15:00 libril.so
+   2672  100644 (1)      0      0   17916 31-Dec-2008 15:00 librilutils.so
+   2673  100644 (1)      0      0   48040 31-Dec-2008 15:00 librs_jni.so
+   2674  100644 (1)      0      0   1292096 31-Dec-2008 15:00 librtmpstack.so
+   2675  100644 (1)      0      0   120644 31-Dec-2008 15:00 librtp_jni.so
+   2676  100644 (1)      0      0   214936 31-Dec-2008 15:00 libsAMRNB.so
+   2677  100644 (1)      0      0   138656 31-Dec-2008 15:00 libsAMRWB.so
+   2678  100644 (1)      0      0   267400 31-Dec-2008 15:00 libsafezone-sw-fips-1.1.so
+   2679  100644 (1)      0      0   17536 31-Dec-2008 15:00 libsaiv_codec.so
+   2680  100644 (1)      0      0   21728 31-Dec-2008 15:00 libsaiv_face_api.so
+   2681  100644 (1)      0      0   38084 31-Dec-2008 15:00 libsaiv_face_jni.so
+   2682  100644 (1)      0      0   759164 31-Dec-2008 15:00 libsaiv_imagesequencestabilizer.so
+   2683  100644 (1)      0      0   320920 31-Dec-2008 15:00 libsaiv_vision.so
+   2684  100644 (1)      0      0   216172 31-Dec-2008 15:00 libsamsungDiamondVoiceExtSwb.so
+   2685  100644 (1)      0      0   22012 31-Dec-2008 15:00 libsamsungRecord.so
+   2686  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsamsungRecord_ns.so
+   2687  100644 (1)      0      0   28772 31-Dec-2008 15:00 libsamsungSoundbooster_plus.so
+   2688  100644 (1)      0      0   17916 31-Dec-2008 15:00 libsamsungearcare.so
+   2689  100644 (1)      0      0   75312 31-Dec-2008 15:00 libsamsungeffect.so
+   2690  100644 (1)      0      0   36820 31-Dec-2008 15:00 libsamsungpowersound.so
+   2691  100644 (1)      0      0   6521344 31-Dec-2008 15:00 libsamsungtts.so
+   2692  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsamsungvad.so
+   2693  100644 (1)      0      0   810692 31-Dec-2008 15:00 libsavsac.so
+   2694  100644 (1)      0      0   400284 31-Dec-2008 15:00 libsavscmn.so
+   2695  100644 (1)      0      0   387884 31-Dec-2008 15:00 libsavsff.so
+   2696  100644 (1)      0      0   39412 31-Dec-2008 15:00 libsavsmeta.so
+   2697  100644 (1)      0      0   1163916 31-Dec-2008 15:00 libsavsvc.so
+   2698  100644 (1)      0      0   38456 31-Dec-2008 15:00 libsccore.so
+   2699  100644 (1)      0      0    5356 31-Dec-2008 15:00 libsccore_csc.so
+   2700  100644 (1)      0      0   30516 31-Dec-2008 15:00 libsdp_crypto.so
+   2701  100644 (1)      0      0   30204 31-Dec-2008 15:00 libsdp_kekm.so
+   2702  100644 (1)      0      0   22012 31-Dec-2008 15:00 libsdp_sdk.so
+   2703  100644 (1)      0      0   26212 31-Dec-2008 15:00 libseams_binder.so
+   2704  100644 (1)      0      0   2443724 31-Dec-2008 15:00 libsec-ril-dsds.so
+   2705  100644 (1)      0      0   2443724 31-Dec-2008 15:00 libsec-ril.so
+   2706  100644 (1)      0      0   50736 31-Dec-2008 15:00 libsec_devenc.so
+   2707  100644 (1)      0      0   42592 31-Dec-2008 15:00 libsec_km.so
+   2708  100644 (1)      0      0   21664 31-Dec-2008 15:00 libsec_sem.so
+   2709  100644 (1)      0      0   39152 31-Dec-2008 15:00 libseccamera_jni.so
+   2710  100644 (1)      0      0   480844 31-Dec-2008 15:00 libseccameracore.so
+   2711  100644 (1)      0      0   46776 31-Dec-2008 15:00 libsecdepth.so
+   2712  100644 (1)      0      0   38568 31-Dec-2008 15:00 libsecface.so
+   2713  100644 (1)      0      0   13832 31-Dec-2008 15:00 libsecfips.so
+   2714  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsechelper_engine.so
+   2715  100644 (1)      0      0   489680 31-Dec-2008 15:00 libsecimaging.so
+   2716  100644 (1)      0      0   929108 31-Dec-2008 15:00 libsecipx.so
+   2717  100644 (1)      0      0   34352 31-Dec-2008 15:00 libsecjpeginterface.so
+   2718  100644 (1)      0      0   17968 31-Dec-2008 15:00 libsecjpegquram.so
+   2719  100644 (1)      0      0   224324 31-Dec-2008 15:00 libseckeyprov.so
+   2720  100644 (1)      0      0   30644 31-Dec-2008 15:00 libsecmediarecorder_jni.so
+   2721  100644 (1)      0      0   22012 31-Dec-2008 15:00 libsecnativefeature.so
+   2722  100644 (1)      0      0   17920 31-Dec-2008 15:00 libsecopenssl_engine.so
+   2723  100644 (1)      0      0   42732 31-Dec-2008 15:00 libsecpkcs11_engine.so
+   2724  100644 (1)      0      0   30208 31-Dec-2008 15:00 libsecril-client.so
+   2725  100644 (1)      0      0   46700 31-Dec-2008 15:00 libsecuibc.so
+   2726  100644 (1)      0      0   308524 31-Dec-2008 15:00 libsecure_storage.so
+   2727  100644 (1)      0      0   25732 31-Dec-2008 15:00 libsecure_storage_jni.so
+   2728  100644 (1)      0      0   79568 31-Dec-2008 15:00 libselinux.so
+   2729  100644 (1)      0      0   17600 31-Dec-2008 15:00 libsem_jni.so
+   2730  100644 (1)      0      0   46692 31-Dec-2008 15:00 libsensorhub.so
+   2731  100644 (1)      0      0   30256 31-Dec-2008 15:00 libsensorlistener.so
+   2732  100644 (1)      0      0   91752 31-Dec-2008 15:00 libsensorservice.so
+   2733  100644 (1)      0      0   17968 31-Dec-2008 15:00 libserviceutility.so
+   2734  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsetproperty.so
+   2735  100644 (1)      0      0   30256 31-Dec-2008 15:00 libsfextaac.so
+   2736  100644 (1)      0      0   34352 31-Dec-2008 15:00 libsfextavi.so
+   2737  100644 (1)      0      0   22048 31-Dec-2008 15:00 libsfextcmn.so
+   2738  100644 (1)      0      0   55456 31-Dec-2008 15:00 libsfextcp.so
+   2739  100644 (1)      0      0   30256 31-Dec-2008 15:00 libsfextflac.so
+   2740  100644 (1)      0      0   30256 31-Dec-2008 15:00 libsfextflv.so
+   2741  100644 (1)      0      0   34352 31-Dec-2008 15:00 libsfextmkv.so
+   2742  100644 (1)      0      0   30256 31-Dec-2008 15:00 libsfextmp4f.so
+   2743  100644 (1)      0      0   30256 31-Dec-2008 15:00 libsfextrmf.so
+   2744  100644 (1)      0      0   34352 31-Dec-2008 15:00 libsfextwmf.so
+   2745  100644 (1)      0      0   258396 31-Dec-2008 15:00 libshdace.so
+   2746  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsigchain.so
+   2747  100644 (1)      0      0   26184 31-Dec-2008 15:00 libsimageis_jni.so
+   2748  100644 (1)      0      0   3362912 31-Dec-2008 15:00 libskia.so
+   2749  100644 (1)      0      0   196936 31-Dec-2008 15:00 libskmm.so
+   2750  100644 (1)      0      0   13664 31-Dec-2008 15:00 libskmm_helper.so
+   2751  100644 (1)      0      0   3954748 31-Dec-2008 15:00 libsmart_cropping.so
+   2752  100644 (1)      0      0   17968 31-Dec-2008 15:00 libsmartfocus_interface.so
+   2753  100644 (1)      0      0   132376 31-Dec-2008 15:00 libsmartfocusengine.so
+   2754  100644 (1)      0      0   1106312 31-Dec-2008 15:00 libsmata.so
+   2755  100644 (1)      0      0   311084 31-Dec-2008 15:00 libsnaace.so
+   2756  100644 (1)      0      0   168132 31-Dec-2008 15:00 libsnamrnb.so
+   2757  100644 (1)      0      0   156560 31-Dec-2008 15:00 libsnamrwb.so
+   2758  100644 (1)      0      0   22144 31-Dec-2008 15:00 libsoftkeymaster.so
+   2759  100644 (1)      0      0   91896 31-Dec-2008 15:00 libsoftkeymasterdevice.so
+   2760  100644 (1)      0      0   87264 31-Dec-2008 15:00 libsomp.so
+   2761  100644 (1)      0      0   12428 31-Dec-2008 15:00 libsomx263dsw.so
+   2762  100644 (1)      0      0   14532 31-Dec-2008 15:00 libsomx264dsw.so
+   2763  100644 (1)      0      0   15648 31-Dec-2008 15:00 libsomxaacd.so
+   2764  100644 (1)      0      0    8500 31-Dec-2008 15:00 libsomxaace.so
+   2765  100644 (1)      0      0   13772 31-Dec-2008 15:00 libsomxadpcmd.so
+   2766  100644 (1)      0      0   16344 31-Dec-2008 15:00 libsomxamrd.so
+   2767  100644 (1)      0      0   59356 31-Dec-2008 15:00 libsomxcmn.so
+   2768  100644 (1)      0      0   16788 31-Dec-2008 15:00 libsomxcore.so
+   2769  100644 (1)      0      0   15156 31-Dec-2008 15:00 libsomxflacd.so
+   2770  100644 (1)      0      0   19696 31-Dec-2008 15:00 libsomxhevcdsw.so
+   2771  100644 (1)      0      0   15804 31-Dec-2008 15:00 libsomxmp3d.so
+   2772  100644 (1)      0      0   10116 31-Dec-2008 15:00 libsomxmp43d.so
+   2773  100644 (1)      0      0   13888 31-Dec-2008 15:00 libsomxmp4vdsw.so
+   2774  100644 (1)      0      0    9544 31-Dec-2008 15:00 libsomxnaace.so
+   2775  100644 (1)      0      0   11944 31-Dec-2008 15:00 libsomxsr263d.so
+   2776  100644 (1)      0      0   11840 31-Dec-2008 15:00 libsomxvc1dsw.so
+   2777  100644 (1)      0      0   16732 31-Dec-2008 15:00 libsomxvencsw.so
+   2778  100644 (1)      0      0   12020 31-Dec-2008 15:00 libsomxvp8d.so
+   2779  100644 (1)      0      0   15160 31-Dec-2008 15:00 libsomxwmad.so
+   2780  100644 (1)      0      0   11648 31-Dec-2008 15:00 libsomxwmv7d.so
+   2781  100644 (1)      0      0   11692 31-Dec-2008 15:00 libsomxwmv8d.so
+   2782  100644 (1)      0      0   17916 31-Dec-2008 15:00 libsonic.so
+   2783  100644 (1)      0      0   346264 31-Dec-2008 15:00 libsonivox.so
+   2784  100644 (1)      0      0   38648 31-Dec-2008 15:00 libsoundpool.so
+   2785  100644 (1)      0      0   17916 31-Dec-2008 15:00 libsoundspeed.so
+   2786  100644 (1)      0      0   50788 31-Dec-2008 15:00 libsoundtrigger.so
+   2787  100644 (1)      0      0   58928 31-Dec-2008 15:00 libsoundtriggerservice.so
+   2788  100644 (1)      0      0   30304 31-Dec-2008 15:00 libsparse.so
+   2789  100644 (1)      0      0   18744 31-Dec-2008 15:00 libspdkeygen.so
+   2790  100644 (1)      0      0   31648 31-Dec-2008 15:00 libspeexresampler.so
+   2791  100644 (1)      0      0   33976 31-Dec-2008 15:00 libspictrl.so
+   2792  100644 (1)      0      0   628040 31-Dec-2008 15:00 libsqlite.so
+   2793  100644 (1)      0      0   38396 31-Dec-2008 15:00 libsqlite_jni.so
+   2794  100644 (1)      0      0   1395464 31-Dec-2008 15:00 libsrib_outfocus.so
+   2795  100644 (1)      0      0   153020 31-Dec-2008 15:00 libssl.so
+   2796  100644 (1)      0      0   1809352 31-Dec-2008 15:00 libstagefright.so
+   2797  100644 (1)      0      0   58928 31-Dec-2008 15:00 libstagefright_amrnb_common.so
+   2798  100644 (1)      0      0   30204 31-Dec-2008 15:00 libstagefright_avc_common.so
+   2799  100644 (1)      0      0   13820 31-Dec-2008 15:00 libstagefright_enc_common.so
+   2800  100644 (1)      0      0   104040 31-Dec-2008 15:00 libstagefright_foundation.so
+   2801  100644 (1)      0      0   83188 31-Dec-2008 15:00 libstagefright_hdcp.so
+   2802  100644 (1)      0      0   17916 31-Dec-2008 15:00 libstagefright_http_support.so
+   2803  100644 (1)      0      0   165424 31-Dec-2008 15:00 libstagefright_httplive.so
+   2804  100644 (1)      0      0   112228 31-Dec-2008 15:00 libstagefright_nts.so
+   2805  100644 (1)      0      0   46640 31-Dec-2008 15:00 libstagefright_ntshttp.so
+   2806  100644 (1)      0      0   214640 31-Dec-2008 15:00 libstagefright_omx.so
+   2807  100644 (1)      0      0   255796 31-Dec-2008 15:00 libstagefright_soft_aacdec.so
+   2808  100644 (1)      0      0   292400 31-Dec-2008 15:00 libstagefright_soft_aacenc.so
+   2809  100644 (1)      0      0   108144 31-Dec-2008 15:00 libstagefright_soft_amrdec.so
+   2810  100644 (1)      0      0   71216 31-Dec-2008 15:00 libstagefright_soft_amrnbenc.so
+   2811  100644 (1)      0      0   176148 31-Dec-2008 15:00 libstagefright_soft_amrwbenc.so
+   2812  100644 (1)      0      0   374320 31-Dec-2008 15:00 libstagefright_soft_avcdec.so
+   2813  100644 (1)      0      0   367516 31-Dec-2008 15:00 libstagefright_soft_avcenc.so
+   2814  100644 (1)      0      0   226872 31-Dec-2008 15:00 libstagefright_soft_flacenc.so
+   2815  100644 (1)      0      0   26160 31-Dec-2008 15:00 libstagefright_soft_g711dec.so
+   2816  100644 (1)      0      0   34508 31-Dec-2008 15:00 libstagefright_soft_gsmdec.so
+   2817  100644 (1)      0      0   411404 31-Dec-2008 15:00 libstagefright_soft_hevcdec.so
+   2818  100644 (1)      0      0   83504 31-Dec-2008 15:00 libstagefright_soft_mp3dec.so
+   2819  100644 (1)      0      0   128560 31-Dec-2008 15:00 libstagefright_soft_mpeg2dec.so
+   2820  100644 (1)      0      0   99888 31-Dec-2008 15:00 libstagefright_soft_mpeg4dec.so
+   2821  100644 (1)      0      0   132656 31-Dec-2008 15:00 libstagefright_soft_mpeg4enc.so
+   2822  100644 (1)      0      0   30256 31-Dec-2008 15:00 libstagefright_soft_opusdec.so
+   2823  100644 (1)      0      0   26160 31-Dec-2008 15:00 libstagefright_soft_rawdec.so
+   2824  100644 (1)      0      0   30256 31-Dec-2008 15:00 libstagefright_soft_vorbisdec.so
+   2825  100644 (1)      0      0   472700 31-Dec-2008 15:00 libstagefright_soft_vpxdec.so
+   2826  100644 (1)      0      0   697904 31-Dec-2008 15:00 libstagefright_soft_vpxenc.so
+   2827  100644 (1)      0      0   450976 31-Dec-2008 15:00 libstagefright_wfd.so
+   2828  100644 (1)      0      0   22012 31-Dec-2008 15:00 libstagefright_yuv.so
+   2829  100644 (1)      0      0   17968 31-Dec-2008 15:00 libstagefrighthw.so
+   2830  100644 (1)      0      0   21972 31-Dec-2008 15:00 libstdc++.so
+   2831  100644 (1)      0      0   2169348 31-Dec-2008 15:00 libsthmb.so
+   2832  100644 (1)      0      0   148644 31-Dec-2008 15:00 libsupershot.so
+   2833  100644 (1)      0      0   292460 31-Dec-2008 15:00 libsurfaceflinger.so
+   2834  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsurfaceflinger_ddmconnection.so
+   2835  100644 (1)      0      0   34404 31-Dec-2008 15:00 libsurfaceutil.so
+   2836  100644 (1)      0      0   22036 31-Dec-2008 15:00 libsuspend.so
+   2837  100644 (1)      0      0   4095460 31-Dec-2008 15:00 libsvoicedll.so
+   2838  100644 (1)      0      0   124400 31-Dec-2008 15:00 libsxqk.so
+   2839  100644 (1)      0      0   30304 31-Dec-2008 15:00 libsynaFpSensorTestNwd.so
+   2840  100644 (1)      0      0   13820 31-Dec-2008 15:00 libsync.so
+   2841  100644 (1)      0      0   34352 31-Dec-2008 15:00 libsysutils.so
+   2842  100644 (1)      0      0   26316 31-Dec-2008 15:00 libtinyalsa.so
+   2843  100644 (1)      0      0   22172 31-Dec-2008 15:00 libtinycompress.so
+   2844  100644 (1)      0      0   17968 31-Dec-2008 15:00 libtlc_comm.so
+   2845  100644 (1)      0      0   89960 31-Dec-2008 15:00 libtlc_direct_comm.so
+   2846  100644 (1)      0      0   34352 31-Dec-2008 15:00 libtlc_proxy_comm.so
+   2847  100644 (1)      0      0   34352 31-Dec-2008 15:00 libtlc_proxy_tui.so
+   2848  100644 (1)      0      0   22012 31-Dec-2008 15:00 libtlc_spay.so
+   2849  100644 (1)      0      0   22012 31-Dec-2008 15:00 libtlc_t2_ks_mi.so
+   2850  100644 (1)      0      0   22012 31-Dec-2008 15:00 libtlc_tima_atn.so
+   2851  100644 (1)      0      0   18044 31-Dec-2008 15:00 libtlc_tima_pkm.so
+   2852  100644 (1)      0      0   26108 31-Dec-2008 15:00 libtlc_tima_tui.so
+   2853  100644 (1)      0      0   100160 31-Dec-2008 15:00 libtlc_tz_ccm.so
+   2854  100644 (1)      0      0   30256 31-Dec-2008 15:00 libtlc_tz_dcm.so
+   2855  100644 (1)      0      0   38448 31-Dec-2008 15:00 libtlc_tz_esecomm.so
+   2856  100644 (1)      0      0   17920 31-Dec-2008 15:00 libtlc_tz_iccc.so
+   2857  100644 (1)      0      0   30204 31-Dec-2008 15:00 libtlc_tz_keystore.so
+   2858  100644 (1)      0      0   110212 31-Dec-2008 15:00 libtlcotp.so
+   2859  100644 (1)      0      0   26212 31-Dec-2008 15:00 libtmdisplay.so
+   2860  100644 (1)      0      0   13820 31-Dec-2008 15:00 libtzyfingr.so
+   2861  100644 (1)      0      0   30308 31-Dec-2008 15:00 libucsengine.so
+   2862  100644 (1)      0      0   26212 31-Dec-2008 15:00 libucsengineode.so
+   2863  100644 (1)      0      0   58980 31-Dec-2008 15:00 libui.so
+   2864  100644 (1)      0      0   18092 31-Dec-2008 15:00 libuibc.so
+   2865  100644 (1)      0      0   17916 31-Dec-2008 15:00 libuniapi.so
+   2866  100644 (1)      0      0   18208 31-Dec-2008 15:00 libuniplugin.so
+   2867  100644 (1)      0      0   13820 31-Dec-2008 15:00 libunshorten.so
+   2868  100644 (1)      0      0   67116 31-Dec-2008 15:00 libunwind.so
+   2869  100644 (1)      0      0   22012 31-Dec-2008 15:00 libusbhost.so
+   2870  100644 (1)      0      0   104052 31-Dec-2008 15:00 libutils.so
+   2871  100644 (1)      0      0   187532 31-Dec-2008 15:00 libuv.so
+   2872  100644 (1)      0      0   2012784 31-Dec-2008 15:00 libvdis_core.so
+   2873  100644 (1)      0      0   17968 31-Dec-2008 15:00 libvdis_interface.so
+   2874  100644 (1)      0      0   435648 31-Dec-2008 15:00 libviewSmoothingNative.so
+   2875  100644 (1)      0      0   30256 31-Dec-2008 15:00 libvirtualdisplay.so
+   2876  100644 (1)      0      0   720332 31-Dec-2008 15:00 libvixl.so
+   2877  100644 (1)      0      0   125460 31-Dec-2008 15:00 libvorbisidec.so
+   2878  100644 (1)      0      0   30676 31-Dec-2008 15:00 libvtmanager.so
+   2879  100644 (1)      0      0   1311188 31-Dec-2008 15:00 libvtstack.so
+   2880  100644 (1)      0      0   83556 31-Dec-2008 15:00 libvulkan_sec.so
+   2881  100644 (1)      0      0   431736 31-Dec-2008 15:00 libwebrtc_audio_preprocessing.so
+   2882  100644 (1)      0      0   17916 31-Dec-2008 15:00 libwebviewchromium_loader.so
+   2883  100644 (1)      0      0   17916 31-Dec-2008 15:00 libwebviewchromium_plat_support.so
+   2884  100644 (1)      0      0   71988 31-Dec-2008 15:00 libwifi-service.so
+   2885  100644 (1)      0      0   181864 31-Dec-2008 15:00 libwilhelm.so
+   2886  100644 (1)      0      0   22016 31-Dec-2008 15:00 libwpa_client.so
+   2887  100644 (1)      0      0   42492 31-Dec-2008 15:00 libwrappergps.so
+   2888  100644 (1)      0      0   893056 31-Dec-2008 15:00 libxml2.so
+   2889  100644 (1)      0      0   112224 31-Dec-2008 15:00 libz.so
+   2890   40755 (2)      0      0    4096 31-Dec-2008 15:00 omx
+   2902   40755 (2)      0      0    4096 31-Dec-2008 15:00 soundfx
+
+debugfs 1.47.2 (1-Jan-2025)
+
+2914   40755 (2)      0      0   16384 31-Dec-2008 15:00 .
+      2   40755 (2)      0      0    4096  1-Jan-1970 00:00 ..
+   2915  100644 (1)      0      0    2312 31-Dec-2008 15:00 crtbegin_so.o
+   2916  100644 (1)      0      0     768 31-Dec-2008 15:00 crtend_so.o
+   2917   40755 (2)      0      0    4096 31-Dec-2008 15:00 drm
+   2921  100644 (1)      0      0    5768 31-Dec-2008 15:00 dts_fbo_textureextraction.so
+   2922  100644 (1)      0      0   13960 31-Dec-2008 15:00 dts_libskia_interface.so
+   2923   40755 (2)      0      0    4096 31-Dec-2008 15:00 egl
+   2925   40755 (2)      0      0    4096 31-Dec-2008 15:00 hw
+   2963  100644 (1)      0      0   554648 31-Dec-2008 15:00 libAstcEnc.so
+   2964  100644 (1)      0      0   835224 31-Dec-2008 15:00 libAutoEnhance.so
+   2965  100644 (1)      0      0   19088 31-Dec-2008 15:00 libCMLads.so
+   2966  100644 (1)      0      0   644984 31-Dec-2008 15:00 libCreateSceneMap.so
+   2967  100644 (1)      0      0    5528 31-Dec-2008 15:00 libCryptionkey.so
+   2968  100644 (1)      0      0   128600 31-Dec-2008 15:00 libDMCImageMatting.so
+   2969  100644 (1)      0      0   976792 31-Dec-2008 15:00 libDualShotMattingCoreLIB.so
+   2970  100644 (1)      0      0   952528 31-Dec-2008 15:00 libEGL.so
+   2971  100644 (1)      0      0   18056 31-Dec-2008 15:00 libETC1.so
+   2972  100644 (1)      0      0   63264 31-Dec-2008 15:00 libExynosHWCService.so
+   2973  100644 (1)      0      0   76296 31-Dec-2008 15:00 libExynosOMX_Core.so
+   2974  100644 (1)      0      0   22160 31-Dec-2008 15:00 libExynosOMX_Resourcemanager.so
+   2975  100644 (1)      0      0   382720 31-Dec-2008 15:00 libFFTEm.so
+   2976  100644 (1)      0      0   865800 31-Dec-2008 15:00 libGLES_trace.so
+   2977  100644 (1)      0      0   50912 31-Dec-2008 15:00 libGLESv1_CM.so
+   2978  100644 (1)      0      0   83680 31-Dec-2008 15:00 libGLESv2.so
+   2979  120644 (7)      0      0      12 15-Dec-2016 03:22 libGLESv3.so
+   2980  100644 (1)      0      0   116632 31-Dec-2008 15:00 libHighLightVideo.so
+   2981  100644 (1)      0      0   124600 31-Dec-2008 15:00 libInteractiveCoachingEngine.so
+   2982  100644 (1)      0      0   26952 31-Dec-2008 15:00 libInteractivePanoramaUtil.so
+   2983  100644 (1)      0      0   16527104 31-Dec-2008 15:00 libLLVM.so
+   2984  100644 (1)      0      0   448456 31-Dec-2008 15:00 libMMCodec.so
+   2985  100644 (1)      0      0   579648 31-Dec-2008 15:00 libMP4Converter.so
+   2986  100644 (1)      0      0   149280 31-Dec-2008 15:00 libMcClient.so
+   2987  100644 (1)      0      0   18056 31-Dec-2008 15:00 libMcRegistry.so
+   2988  100644 (1)      0      0    9608 31-Dec-2008 15:00 libMxmUVSensor-jni.so
+   2989  100644 (1)      0      0   3546024 31-Dec-2008 15:00 libObjectAndSceneClassification_2.5_OD.so
+   2990  100644 (1)      0      0   12725008 31-Dec-2008 15:00 libOpenCv.so
+   2991  100644 (1)      0      0    9944 31-Dec-2008 15:00 libOpenMAXAL.so
+   2992  100644 (1)      0      0   14040 31-Dec-2008 15:00 libOpenSLES.so
+   2993  100644 (1)      0      0   38616 31-Dec-2008 15:00 libPedometer.so
+   2994  100644 (1)      0      0   865776 31-Dec-2008 15:00 libQjpeg.so
+   2995  100644 (1)      0      0   594616 31-Dec-2008 15:00 libQmageDecoder.so
+   2996  100644 (1)      0      0   363688 31-Dec-2008 15:00 libRS.so
+   2997  100644 (1)      0      0   284416 31-Dec-2008 15:00 libRSCpuRef.so
+   2998  100644 (1)      0      0   206568 31-Dec-2008 15:00 libRSDriver.so
+   2999  100644 (1)      0      0   173800 31-Dec-2008 15:00 libRScpp.so
+   3000  100644 (1)      0      0    9864 31-Dec-2008 15:00 libSEC_EGL.so
+   3001  100644 (1)      0      0   95752 31-Dec-2008 15:00 libSEF.so
+   3002  100644 (1)      0      0   13632 31-Dec-2008 15:00 libSEF4MP4.so
+   3003  100644 (1)      0      0   18400 31-Dec-2008 15:00 libSLinkNTSMngr_jni.so
+   3004  100644 (1)      0      0   17800 31-Dec-2008 15:00 libSRIBSE_Interface.so
+   3005  100644 (1)      0      0   817032 31-Dec-2008 15:00 libSRIBSE_Lib.so
+   3006  100644 (1)      0      0   706584 31-Dec-2008 15:00 libSSOCRLibs.so
+   3007  100644 (1)      0      0   1097760 31-Dec-2008 15:00 libSamsungAPVoiceEngine.so
+   3008  100644 (1)      0      0   18464 31-Dec-2008 15:00 libSamsungBCPP.so
+   3009  100644 (1)      0      0   38784 31-Dec-2008 15:00 libSamsungMusic_v5.so
+   3010  100644 (1)      0      0   2507408 31-Dec-2008 15:00 libSamsungPDLComposer_MD2.so
+   3011  100644 (1)      0      0   1201960 31-Dec-2008 15:00 libSamsungPkcs11Wrapper.so
+   3012  100644 (1)      0      0   18136 31-Dec-2008 15:00 libSecEDSVendorBase.so
+   3013  100644 (1)      0      0   18656 31-Dec-2008 15:00 libSecExternalDisplay_jni.so
+   3014  100644 (1)      0      0   18208 31-Dec-2008 15:00 libSecExternalDisplayinterface.so
+   3015  100644 (1)      0      0   63264 31-Dec-2008 15:00 libSecExternalDisplayservice.so
+   3016  100644 (1)      0      0   464840 31-Dec-2008 15:00 libSecMMCodec.so
+   3017  100644 (1)      0      0   124424 31-Dec-2008 15:00 libSecurityManagerNative.so
+   3018  100644 (1)      0      0   1356000 31-Dec-2008 15:00 libSensorNativeProtocol.so
+   3019  100644 (1)      0      0   727144 31-Dec-2008 15:00 libSensoryBargeInEngine.so
+   3020  100644 (1)      0      0   6958544 31-Dec-2008 15:00 libSgi.so
+   3021  100644 (1)      0      0   124592 31-Dec-2008 15:00 libSmartClipEffect.so
+   3022  100644 (1)      0      0   26000 31-Dec-2008 15:00 libSmartVolumeLib.so
+   3023  100644 (1)      0      0   44424 31-Dec-2008 15:00 libSoundAlive_SRC192_ver205a.so
+   3024  100644 (1)      0      0   56968 31-Dec-2008 15:00 libSoundAlive_VSP_ver316a_ARMCpp_64bit.so
+   3025  100644 (1)      0      0   18136 31-Dec-2008 15:00 libSpotLight.so
+   3026  100644 (1)      0      0   50664 31-Dec-2008 15:00 libSwPedometer.so
+   3027  100644 (1)      0      0   13968 31-Dec-2008 15:00 libTui.so
+   3028  100644 (1)      0      0   911928 31-Dec-2008 15:00 lib_AnimationEngine_M.so
+   3029  100644 (1)      0      0   13792 31-Dec-2008 15:00 lib_SamsungVAD_v01009.so
+   3030  100644 (1)      0      0   25496 31-Dec-2008 15:00 lib_Samsung_DJ_Effect.so
+   3031  100644 (1)      0      0   87632 31-Dec-2008 15:00 lib_stressanalyzer_v03_jni.so
+   3032  100644 (1)      0      0    9864 31-Dec-2008 15:00 libabcfingr.so
+   3033  100644 (1)      0      0   18224 31-Dec-2008 15:00 libaccauthentication_jni.so
+   3034  100644 (1)      0      0   41360 31-Dec-2008 15:00 libaed.so
+   3035  100644 (1)      0      0   10816 31-Dec-2008 15:00 libagc_max.so
+   3036  100644 (1)      0      0    9888 31-Dec-2008 15:00 libanalytics.so
+   3037  100644 (1)      0      0   96032 31-Dec-2008 15:00 libandroid.so
+   3038  100644 (1)      0      0   1652680 31-Dec-2008 15:00 libandroid_runtime.so
+   3039  100644 (1)      0      0   403704 31-Dec-2008 15:00 libandroid_servers.so
+   3040  100644 (1)      0      0   19080 31-Dec-2008 15:00 libandroid_ssrm.so
+   3041  100644 (1)      0      0   259944 31-Dec-2008 15:00 libandroidfw.so
+   3042  100644 (1)      0      0   165664 31-Dec-2008 15:00 libapex.so
+   3043  100644 (1)      0      0   14200 31-Dec-2008 15:00 libapex_jni.so
+   3044  100644 (1)      0      0   50976 31-Dec-2008 15:00 libapexcmn.so
+   3045  100644 (1)      0      0   71456 31-Dec-2008 15:00 libapve-client.so
+   3046  100644 (1)      0      0   348056 31-Dec-2008 15:00 libarac.so
+   3047  100644 (1)      0      0   460336 31-Dec-2008 15:00 libarccamera.so
+   3048  100644 (1)      0      0   3587496 31-Dec-2008 15:00 libarcsoft_bestphoto_select.so
+   3049  100644 (1)      0      0   10049304 31-Dec-2008 15:00 libarcsoft_selfie_camera_lite.so
+   3050  100644 (1)      0      0   6066336 31-Dec-2008 15:00 libart-compiler.so
+   3051  100644 (1)      0      0   187176 31-Dec-2008 15:00 libart-disassembler.so
+   3052  100644 (1)      0      0   7508704 31-Dec-2008 15:00 libart.so
+   3053  100644 (1)      0      0   1259272 31-Dec-2008 15:00 libatomcore.so
+   3054  100644 (1)      0      0   34184 31-Dec-2008 15:00 libatomjpeg.so
+   3055  100644 (1)      0      0   13968 31-Dec-2008 15:00 libatparser.so
+   3056  100644 (1)      0      0   31168 31-Dec-2008 15:00 libaudioeffect_jni.so
+   3057  100644 (1)      0      0   141016 31-Dec-2008 15:00 libaudiopolicyenginedefault.so
+   3058  100644 (1)      0      0    5696 31-Dec-2008 15:00 libaudiopolicymanager.so
+   3059  100644 (1)      0      0   348560 31-Dec-2008 15:00 libaudiopolicymanagerdefault.so
+   3060  100644 (1)      0      0   46728 31-Dec-2008 15:00 libaudioutils.so
+   3061  100644 (1)      0      0   46808 31-Dec-2008 15:00 libbacktrace.so
+   3062  100644 (1)      0      0   38712 31-Dec-2008 15:00 libbase.so
+   3063  100644 (1)      0      0   239600 31-Dec-2008 15:00 libbauthserver.so
+   3064  100644 (1)      0      0   50568 31-Dec-2008 15:00 libbauthtzcommon.so
+   3065  100644 (1)      0      0   407352 31-Dec-2008 15:00 libbcc.so
+   3066  100644 (1)      0      0   309048 31-Dec-2008 15:00 libbcinfo.so
+   3067  100644 (1)      0      0   329512 31-Dec-2008 15:00 libbinder.so
+   3068  100644 (1)      0      0   1062560 31-Dec-2008 15:00 libblas.so
+   3069  100644 (1)      0      0   87344 31-Dec-2008 15:00 libblurdetection.so
+   3070  100644 (1)      0      0    9944 31-Dec-2008 15:00 libblurdetection_interface.so
+   3071  100644 (1)      0      0   83360 31-Dec-2008 15:00 libbrnn.so
+   3072  100644 (1)      0      0    9864 31-Dec-2008 15:00 libbrnne_jni.so
+   3073  100644 (1)      0      0   944056 31-Dec-2008 15:00 libc++.so
+   3074  100644 (1)      0      0   1028120 31-Dec-2008 15:00 libc.so
+   3075  100644 (1)      0      0   366384 31-Dec-2008 15:00 libcamera_client.so
+   3076  100644 (1)      0      0   42704 31-Dec-2008 15:00 libcamera_metadata.so
+   3077  100644 (1)      0      0    5768 31-Dec-2008 15:00 libcc_manager.so
+   3078  100644 (1)      0      0   665552 31-Dec-2008 15:00 libcharon.so
+   3079  100644 (1)      0      0   267036 31-Dec-2008 15:00 libclcore.bc
+   3080  100644 (1)      0      0   278988 31-Dec-2008 15:00 libclcore_debug.bc
+   3081  100644 (1)      0      0   83744 31-Dec-2008 15:00 libcommon_time_client.so
+   3082  100644 (1)      0      0   112368 31-Dec-2008 15:00 libcompiler_rt.so
+   3083  100644 (1)      0      0   47992 31-Dec-2008 15:00 libcordon.so
+   3084  100644 (1)      0      0   22472 31-Dec-2008 15:00 libcppjni.so
+   3085  100644 (1)      0      0   100056 31-Dec-2008 15:00 libcpve-client.so
+   3086  100644 (1)      0      0   1137280 31-Dec-2008 15:00 libcrypto-rename.so
+   3087  100644 (1)      0      0   1349504 31-Dec-2008 15:00 libcrypto.so
+   3088  100644 (1)      0      0   22152 31-Dec-2008 15:00 libcsc.so
+   3089  100644 (1)      0      0   395120 31-Dec-2008 15:00 libcurl.so
+   3090  100644 (1)      0      0   96136 31-Dec-2008 15:00 libcutils.so
+   3091  100644 (1)      0      0    5768 31-Dec-2008 15:00 libdcm_adapter.so
+   3092  100644 (1)      0      0   10000 31-Dec-2008 15:00 libdcm_engine.so
+   3093  100644 (1)      0      0    9944 31-Dec-2008 15:00 libdefcontainer_jni.so
+   3094  100644 (1)      0      0    5480 31-Dec-2008 15:00 libdiagmonagent.so
+   3095  100644 (1)      0      0   59112 31-Dec-2008 15:00 libdirencryption.so
+   3096  100644 (1)      0      0   22152 31-Dec-2008 15:00 libdiskconfig.so
+   3097  100644 (1)      0      0   100056 31-Dec-2008 15:00 libdisplay.so
+   3098  100644 (1)      0      0   180032 31-Dec-2008 15:00 libdk_native.so
+   3099  100644 (1)      0      0   13704 31-Dec-2008 15:00 libdk_native_client.so
+   3100  100644 (1)      0      0    5696 31-Dec-2008 15:00 libdl.so
+   3101  100644 (1)      0      0   55408 31-Dec-2008 15:00 libdlp_sdk.so
+   3102  100644 (1)      0      0   2119768 31-Dec-2008 15:00 libdmcDLFR.so
+   3103  100644 (1)      0      0   2185984 31-Dec-2008 15:00 libdmcFaceEngine.so
+   3104  100644 (1)      0      0   198880 31-Dec-2008 15:00 libdmcLMDEngine.so
+   3105  100644 (1)      0      0   240376 31-Dec-2008 15:00 libdmcMVFD.so
+   3106  100644 (1)      0      0   1001344 31-Dec-2008 15:00 libdmcSmartDP.so
+   3107  100644 (1)      0      0   1075056 31-Dec-2008 15:00 libdmcSmartUX.so
+   3108  100644 (1)      0      0   170568 31-Dec-2008 15:00 libdmcfcEngine.so
+   3109  100644 (1)      0      0   18152 31-Dec-2008 15:00 libdprw.so
+   3110  100644 (1)      0      0   165664 31-Dec-2008 15:00 libdrmframework.so
+   3111  100644 (1)      0      0   47336 31-Dec-2008 15:00 libdrmframework_jni.so
+   3112  100644 (1)      0      0   34592 31-Dec-2008 15:00 libedmnativehelper.so
+   3113  100644 (1)      0      0   30496 31-Dec-2008 15:00 libedmnativehelperservice.so
+   3114  100644 (1)      0      0   18136 31-Dec-2008 15:00 libeffects.so
+   3115  100644 (1)      0      0   17832 31-Dec-2008 15:00 libegis_fp_normal_sensor_test.so
+   3116  100644 (1)      0      0   30088 31-Dec-2008 15:00 libengmode.so
+   3117  100644 (1)      0      0   272328 31-Dec-2008 15:00 libepm.so
+   3118  100644 (1)      0      0    9864 31-Dec-2008 15:00 libesecomm_adapter.so
+   3119  100644 (1)      0      0   34184 31-Dec-2008 15:00 libete.so
+   3120  100644 (1)      0      0   1853056 31-Dec-2008 15:00 libevs_float.so
+   3121  100644 (1)      0      0   276200 31-Dec-2008 15:00 libexif.so
+   3122  100644 (1)      0      0   284376 31-Dec-2008 15:00 libexifa.so
+   3123  100644 (1)      0      0   149072 31-Dec-2008 15:00 libexpat.so
+   3124  100644 (1)      0      0   54784 31-Dec-2008 15:00 libext2_blkid.so
+   3125  100644 (1)      0      0   13968 31-Dec-2008 15:00 libext2_com_err.so
+   3126  100644 (1)      0      0   31744 31-Dec-2008 15:00 libext2_e2p.so
+   3127  100644 (1)      0      0   22232 31-Dec-2008 15:00 libext2_profile.so
+   3128  100644 (1)      0      0   34616 31-Dec-2008 15:00 libext2_quota.so
+   3129  100644 (1)      0      0   13968 31-Dec-2008 15:00 libext2_uuid.so
+   3130  100644 (1)      0      0   248600 31-Dec-2008 15:00 libext2fs.so
+   3131  100644 (1)      0      0   71312 31-Dec-2008 15:00 libext4_utils.so
+   3132  100644 (1)      0      0   1643144 31-Dec-2008 15:00 libexynoscamera.so
+   3133  100644 (1)      0      0   1256296 31-Dec-2008 15:00 libexynoscamera3.so
+   3134  100644 (1)      0      0   50904 31-Dec-2008 15:00 libexynosgscaler.so
+   3135  100644 (1)      0      0   38656 31-Dec-2008 15:00 libexynosscaler.so
+   3136  100644 (1)      0      0   14040 31-Dec-2008 15:00 libexynosutils.so
+   3137  100644 (1)      0      0   34440 31-Dec-2008 15:00 libexynosv4l2.so
+   3138  100644 (1)      0      0   18056 31-Dec-2008 15:00 libf2fs_sparseblock.so
+   3139  100644 (1)      0      0   34448 31-Dec-2008 15:00 libfactoryutil.so
+   3140  100644 (1)      0      0   34432 31-Dec-2008 15:00 libfdb.so
+   3141  100644 (1)      0      0   21896 31-Dec-2008 15:00 libfidoauthnr.so
+   3142  100644 (1)      0      0   190168 31-Dec-2008 15:00 libfilterfw.so
+   3143  100644 (1)      0      0   1163528 31-Dec-2008 15:00 libfilterpack_facedetect.so
+   3144  100644 (1)      0      0    9864 31-Dec-2008 15:00 libfilterpack_imageproc.so
+   3145  100644 (1)      0      0   35704 31-Dec-2008 15:00 libfimg.so
+   3146  100644 (1)      0      0   14040 31-Dec-2008 15:00 libflashedlls_interface.so
+   3147  100644 (1)      0      0   444120 31-Dec-2008 15:00 libft2.so
+   3148  100644 (1)      0      0   34520 31-Dec-2008 15:00 libgabi++.so
+   3149  100644 (1)      0      0   22160 31-Dec-2008 15:00 libgatekeeper.so
+   3150  100644 (1)      0      0   18136 31-Dec-2008 15:00 libgdmcprov.so
+   3151  100644 (1)      0      0   542712 31-Dec-2008 15:00 libgui.so
+   3152  100644 (1)      0      0   14040 31-Dec-2008 15:00 libhardware.so
+   3153  100644 (1)      0      0   38672 31-Dec-2008 15:00 libhardware_legacy.so
+   3154  100644 (1)      0      0   329616 31-Dec-2008 15:00 libharfbuzz_ng.so
+   3155  100644 (1)      0      0   18064 31-Dec-2008 15:00 libhdmi.so
+   3156  100644 (1)      0      0   14032 31-Dec-2008 15:00 libhidcommand_jni.so
+   3157  100644 (1)      0      0   18136 31-Dec-2008 15:00 libhighlight_interface.so
+   3158  100644 (1)      0      0   182288 31-Dec-2008 15:00 libhr.so
+   3159  100644 (1)      0      0   75480 31-Dec-2008 15:00 libhwcutils.so
+   3160  100644 (1)      0      0   87864 31-Dec-2008 15:00 libhwjpeg.so
+   3161  100644 (1)      0      0   728248 31-Dec-2008 15:00 libhwui.so
+   3162  100644 (1)      0      0   88808 31-Dec-2008 15:00 libhydra.so
+   3163  100644 (1)      0      0   1386392 31-Dec-2008 15:00 libhypermotion_core.so
+   3164  100644 (1)      0      0    9944 31-Dec-2008 15:00 libhypermotion_interface.so
+   3165  100644 (1)      0      0   2336912 31-Dec-2008 15:00 libicui18n.so
+   3166  100644 (1)      0      0   1701592 31-Dec-2008 15:00 libicuuc.so
+   3167  100644 (1)      0      0   3659152 31-Dec-2008 15:00 libimage_flashed_lls.so
+   3168  100644 (1)      0      0   5514640 31-Dec-2008 15:00 libimage_lls.so
+   3169  100644 (1)      0      0   96064 31-Dec-2008 15:00 libimagefilter.so
+   3170  100644 (1)      0      0   87840 31-Dec-2008 15:00 libimg_utils.so
+   3171  100644 (1)      0      0   11682784 31-Dec-2008 15:00 libims_engine.so
+   3172  100644 (1)      0      0   214824 31-Dec-2008 15:00 libinput.so
+   3173  100644 (1)      0      0   468832 31-Dec-2008 15:00 libinputflinger.so
+   3174  100644 (1)      0      0   63192 31-Dec-2008 15:00 libinputservice.so
+   3175  100644 (1)      0      0    9864 31-Dec-2008 15:00 libion.so
+   3176  100644 (1)      0      0    5768 31-Dec-2008 15:00 libion_exynos.so
+   3177  100644 (1)      0      0   46944 31-Dec-2008 15:00 libiprouteutil.so
+   3178  100644 (1)      0      0   63256 31-Dec-2008 15:00 libjansson.so
+   3179  100644 (1)      0      0   381424 31-Dec-2008 15:00 libjavacore.so
+   3180  100644 (1)      0      0   179696 31-Dec-2008 15:00 libjavacrypto.so
+   3181  100644 (1)      0      0   22496 31-Dec-2008 15:00 libjni_pacprocessor.so
+   3182  100644 (1)      0      0    9864 31-Dec-2008 15:00 libjnigraphics.so
+   3183  100644 (1)      0      0   227032 31-Dec-2008 15:00 libjpeg.so
+   3184  100644 (1)      0      0   18136 31-Dec-2008 15:00 libjpegQtable_interface.so
+   3185  100644 (1)      0      0   22232 31-Dec-2008 15:00 libjpega.so
+   3186  100644 (1)      0      0   18660448 31-Dec-2008 15:00 libk2ViewerJni.so
+   3187  100644 (1)      0      0   1934288 31-Dec-2008 15:00 libkerberos.so
+   3188  100644 (1)      0      0   161704 31-Dec-2008 15:00 libkeymaster1.so
+   3189  100644 (1)      0      0   71120 31-Dec-2008 15:00 libkeymaster_helper.so
+   3190  100644 (1)      0      0   22408 31-Dec-2008 15:00 libkeymaster_mdfpp.so
+   3191  100644 (1)      0      0   50904 31-Dec-2008 15:00 libkeymaster_messages.so
+   3192  100644 (1)      0      0   14040 31-Dec-2008 15:00 libkeystore-engine.so
+   3193  100644 (1)      0      0   75552 31-Dec-2008 15:00 libkeystore_binder.so
+   3194  100644 (1)      0      0    5696 31-Dec-2008 15:00 libkeyutils.so
+   3195  100644 (1)      0      0   42632 31-Dec-2008 15:00 libknox_encryption.so
+   3196  100644 (1)      0      0   30344 31-Dec-2008 15:00 libknox_km.so
+   3197  100644 (1)      0      0   13960 31-Dec-2008 15:00 libknox_legacy_ode_km.so
+   3198  100644 (1)      0      0   264736 31-Dec-2008 15:00 libknox_migration.so
+   3199  100644 (1)      0      0    9864 31-Dec-2008 15:00 libknoxvpnfdsender.so
+   3200  100644 (1)      0      0   75052 31-Dec-2008 15:00 libldc_core.so
+   3201  100644 (1)      0      0    9944 31-Dec-2008 15:00 liblls_interface.so
+   3202  100644 (1)      0      0    5512 31-Dec-2008 15:00 libload-strings.so
+   3203  100644 (1)      0      0   38728 31-Dec-2008 15:00 liblog.so
+   3204  100644 (1)      0      0   13960 31-Dec-2008 15:00 liblogwrap.so
+   3205  100644 (1)      0      0   235544 31-Dec-2008 15:00 libm.so
+   3206  100644 (1)      0      0   358128 31-Dec-2008 15:00 libmaet.so
+   3207  100644 (1)      0      0   13720 31-Dec-2008 15:00 libmaxflicker.so
+   3208  100644 (1)      0      0   145712 31-Dec-2008 15:00 libmctraster.so
+   3209  100644 (1)      0      0   34440 31-Dec-2008 15:00 libmdnssd.so
+   3210  100644 (1)      0      0   1115960 31-Dec-2008 15:00 libmedia.so
+   3211  100644 (1)      0      0   491944 31-Dec-2008 15:00 libmedia_jni.so
+   3212  100644 (1)      0      0   71576 31-Dec-2008 15:00 libmediandk.so
+   3213  100644 (1)      0      0   38688 31-Dec-2008 15:00 libmediautils.so
+   3214  100644 (1)      0      0    9864 31-Dec-2008 15:00 libmemtrack.so
+   3215  100644 (1)      0      0   91936 31-Dec-2008 15:00 libminikin.so
+   3216  100644 (1)      0      0   2266512 31-Dec-2008 15:00 libmorpho_panorama_wa_for_viewer.so
+   3217  100644 (1)      0      0   99648 31-Dec-2008 15:00 libmorpho_sensor_fusion_for_viewer.so
+   3218  100644 (1)      0      0    5848 31-Dec-2008 15:00 libmpp.so
+   3219  100644 (1)      0      0   136920 31-Dec-2008 15:00 libmtp.so
+   3220  100644 (1)      0      0   458224 31-Dec-2008 15:00 libmtp_samsung.so
+   3221  100644 (1)      0      0   46928 31-Dec-2008 15:00 libmtp_samsung_jni.so
+   3222  100644 (1)      0      0   14056 31-Dec-2008 15:00 libnativebridge.so
+   3223  100644 (1)      0      0   34464 31-Dec-2008 15:00 libnativehelper.so
+   3224  100644 (1)      0      0   259896 31-Dec-2008 15:00 libnativemr.so
+   3225  100644 (1)      0      0   50904 31-Dec-2008 15:00 libnbaio.so
+   3226  100644 (1)      0      0    9888 31-Dec-2008 15:00 libnetd_client.so
+   3227  100644 (1)      0      0   22160 31-Dec-2008 15:00 libnetlink.so
+   3228  100644 (1)      0      0   42640 31-Dec-2008 15:00 libnetutils.so
+   3229  100644 (1)      0      0   956024 31-Dec-2008 15:00 libnfc-nci.so
+   3230  100644 (1)      0      0   704336 31-Dec-2008 15:00 libnfc_nci_jni.so
+   3231  100644 (1)      0      0   120632 31-Dec-2008 15:00 libnl.so
+   3232  100644 (1)      0      0    9872 31-Dec-2008 15:00 libnvaccessor_fb.so
+   3233  100644 (1)      0      0   138744 31-Dec-2008 15:00 libomacp.so
+   3234  100644 (1)      0      0   509976 31-Dec-2008 15:00 libomafldrm.so
+   3235  100644 (1)      0      0   13968 31-Dec-2008 15:00 libomission_avoidance.so
+   3236  100644 (1)      0      0   42632 31-Dec-2008 15:00 libopensslsmime.so
+   3237  100644 (1)      0      0   313048 31-Dec-2008 15:00 libopus.so
+   3238  100644 (1)      0      0   6729304 31-Dec-2008 15:00 libpac.so
+   3239  100644 (1)      0      0   104328 31-Dec-2008 15:00 libpadm.so
+   3240  100644 (1)      0      0    5464 31-Dec-2008 15:00 libpcmnb.so
+   3241  100644 (1)      0      0   108200 31-Dec-2008 15:00 libpcre.so
+   3242  100644 (1)      0      0   4449744 31-Dec-2008 15:00 libpdfium.so
+   3243  100644 (1)      0      0   18056 31-Dec-2008 15:00 libpersona.so
+   3244  100644 (1)      0      0   208640 31-Dec-2008 15:00 libpixelflinger.so
+   3245  100644 (1)      0      0   1657296 31-Dec-2008 15:00 libplayready_v2.5.so
+   3246  100644 (1)      0      0   206496 31-Dec-2008 15:00 libpng.so
+   3247  100644 (1)      0      0    9952 31-Dec-2008 15:00 libpower.so
+   3248  100644 (1)      0      0   18208 31-Dec-2008 15:00 libpowermanager.so
+   3249  100644 (1)      0      0    9912 31-Dec-2008 15:00 libprintspooler_jni6.so
+   3250  100644 (1)      0      0    9864 31-Dec-2008 15:00 libprocessgroup.so
+   3251  100644 (1)      0      0   1009456 31-Dec-2008 15:00 libprotobuf-cpp-full.so
+   3252  100644 (1)      0      0   149296 31-Dec-2008 15:00 libprotobuf-cpp-lite.so
+   3253  100644 (1)      0      0   861440 31-Dec-2008 15:00 libqjpeg_secvision.so
+   3254  100644 (1)      0      0   633216 31-Dec-2008 15:00 libquramagifencoder_L.so
+   3255  100644 (1)      0      0   132704 31-Dec-2008 15:00 libquramimagecodec.so
+   3256  100644 (1)      0      0   71456 31-Dec-2008 15:00 libradio.so
+   3257  100644 (1)      0      0    9864 31-Dec-2008 15:00 libradio_metadata.so
+   3258  100644 (1)      0      0   71384 31-Dec-2008 15:00 libradioservice.so
+   3259  100644 (1)      0      0   42736 31-Dec-2008 15:00 libreference-ril.so
+   3260  100644 (1)      0      0   55072 31-Dec-2008 15:00 libremotedesktop_client.so
+   3261  100644 (1)      0      0   38616 31-Dec-2008 15:00 libremotedesktopservice.so
+   3262  100644 (1)      0      0   127368 31-Dec-2008 15:00 libril.so
+   3263  100644 (1)      0      0    9864 31-Dec-2008 15:00 librilutils.so
+   3264  100644 (1)      0      0   74208 31-Dec-2008 15:00 librs_jni.so
+   3265  100644 (1)      0      0   1476728 31-Dec-2008 15:00 librtmpstack.so
+   3266  100644 (1)      0      0   215168 31-Dec-2008 15:00 librtp_jni.so
+   3267  100644 (1)      0      0   230384 31-Dec-2008 15:00 libsAMRNB.so
+   3268  100644 (1)      0      0   163720 31-Dec-2008 15:00 libsAMRWB.so
+   3269  100644 (1)      0      0   333328 31-Dec-2008 15:00 libsafezone-sw-fips-1.1.so
+   3270  100644 (1)      0      0   1816616 31-Dec-2008 15:00 libsaiv.so
+   3271  100644 (1)      0      0   13632 31-Dec-2008 15:00 libsaiv_codec.so
+   3272  100644 (1)      0      0   17824 31-Dec-2008 15:00 libsaiv_face_api.so
+   3273  100644 (1)      0      0   50568 31-Dec-2008 15:00 libsaiv_face_jni.so
+   3274  100644 (1)      0      0   1427184 31-Dec-2008 15:00 libsaiv_imagesequencestabilizer.so
+   3275  100644 (1)      0      0   640888 31-Dec-2008 15:00 libsaiv_vision.so
+   3276  100644 (1)      0      0   128728 31-Dec-2008 15:00 libsamsungeffect.so
+   3277  100644 (1)      0      0   9345824 31-Dec-2008 15:00 libsamsungtts.so
+   3278  100644 (1)      0      0    5696 31-Dec-2008 15:00 libsamsungvad.so
+   3279  100644 (1)      0      0   802920 31-Dec-2008 15:00 libsavsac.so
+   3280  100644 (1)      0      0   417152 31-Dec-2008 15:00 libsavscmn.so
+   3281  100644 (1)      0      0   382376 31-Dec-2008 15:00 libsavsff.so
+   3282  100644 (1)      0      0   43680 31-Dec-2008 15:00 libsavsmeta.so
+   3283  100644 (1)      0      0   1166328 31-Dec-2008 15:00 libsavsvc.so
+   3284  100644 (1)      0      0   46816 31-Dec-2008 15:00 libsccore.so
+   3285  100644 (1)      0      0    5544 31-Dec-2008 15:00 libsccore_csc.so
+   3286  100644 (1)      0      0   30680 31-Dec-2008 15:00 libsdp_crypto.so
+   3287  100644 (1)      0      0   26248 31-Dec-2008 15:00 libsdp_kekm.so
+   3288  100644 (1)      0      0   18056 31-Dec-2008 15:00 libsdp_sdk.so
+   3289  100644 (1)      0      0   22304 31-Dec-2008 15:00 libseams_binder.so
+   3290  100644 (1)      0      0   3779592 31-Dec-2008 15:00 libsec-ril-dsds.so
+   3291  100644 (1)      0      0   3775496 31-Dec-2008 15:00 libsec-ril.so
+   3292  100644 (1)      0      0   55000 31-Dec-2008 15:00 libsec_devenc.so
+   3293  100644 (1)      0      0   13960 31-Dec-2008 15:00 libsec_ecryptfs.so
+   3294  100644 (1)      0      0   42848 31-Dec-2008 15:00 libsec_km.so
+   3295  100644 (1)      0      0   71464 31-Dec-2008 15:00 libsec_ode_keymanager.so
+   3296  100644 (1)      0      0   88312 31-Dec-2008 15:00 libsec_ode_migration.so
+   3297  100644 (1)      0      0   21896 31-Dec-2008 15:00 libsec_sem.so
+   3298  100644 (1)      0      0   48184 31-Dec-2008 15:00 libseccamera_jni.so
+   3299  100644 (1)      0      0    5792 31-Dec-2008 15:00 libsecfips.so
+   3300  100644 (1)      0      0    5768 31-Dec-2008 15:00 libsechelper_engine.so
+   3301  100644 (1)      0      0   723736 31-Dec-2008 15:00 libsecimaging.so
+   3302  100644 (1)      0      0   38616 31-Dec-2008 15:00 libsecjpeginterface.so
+   3303  100644 (1)      0      0   14040 31-Dec-2008 15:00 libsecjpegquram.so
+   3304  100644 (1)      0      0   175568 31-Dec-2008 15:00 libseckeyprov.so
+   3305  100644 (1)      0      0   31168 31-Dec-2008 15:00 libsecmediarecorder_jni.so
+   3306  100644 (1)      0      0   22152 31-Dec-2008 15:00 libsecnativefeature.so
+   3307  100644 (1)      0      0   13968 31-Dec-2008 15:00 libsecopenssl_engine.so
+   3308  100644 (1)      0      0   67656 31-Dec-2008 15:00 libsecpkcs11_engine.so
+   3309  100644 (1)      0      0   34448 31-Dec-2008 15:00 libsecril-client.so
+   3310  100644 (1)      0      0   1373352 31-Dec-2008 15:00 libsecsqlite.so
+   3311  100644 (1)      0      0   272024 31-Dec-2008 15:00 libsecure_storage.so
+   3312  100644 (1)      0      0   21848 31-Dec-2008 15:00 libsecure_storage_jni.so
+   3313  100644 (1)      0      0   116592 31-Dec-2008 15:00 libselinux.so
+   3314  100644 (1)      0      0   13704 31-Dec-2008 15:00 libsem_jni.so
+   3315  100644 (1)      0      0   63264 31-Dec-2008 15:00 libsensorhub.so
+   3316  100644 (1)      0      0   75552 31-Dec-2008 15:00 libsensorhubservice.so
+   3317  100644 (1)      0      0   34520 31-Dec-2008 15:00 libsensorlistener.so
+   3318  100644 (1)      0      0   161576 31-Dec-2008 15:00 libsensorservice.so
+   3319  100644 (1)      0      0   18136 31-Dec-2008 15:00 libserviceutility.so
+   3320  100644 (1)      0      0    5768 31-Dec-2008 15:00 libsetproperty.so
+   3321  100644 (1)      0      0   34520 31-Dec-2008 15:00 libsfextaac.so
+   3322  100644 (1)      0      0   34520 31-Dec-2008 15:00 libsfextavi.so
+   3323  100644 (1)      0      0   22272 31-Dec-2008 15:00 libsfextcmn.so
+   3324  100644 (1)      0      0   47448 31-Dec-2008 15:00 libsfextcp.so
+   3325  100644 (1)      0      0   30424 31-Dec-2008 15:00 libsfextflac.so
+   3326  100644 (1)      0      0   30424 31-Dec-2008 15:00 libsfextflv.so
+   3327  100644 (1)      0      0   34520 31-Dec-2008 15:00 libsfextmkv.so
+   3328  100644 (1)      0      0   30424 31-Dec-2008 15:00 libsfextmp4f.so
+   3329  100644 (1)      0      0   30424 31-Dec-2008 15:00 libsfextrmf.so
+   3330  100644 (1)      0      0   34520 31-Dec-2008 15:00 libsfextwmf.so
+   3331  100644 (1)      0      0    5768 31-Dec-2008 15:00 libsigchain.so
+   3332  100644 (1)      0      0   22280 31-Dec-2008 15:00 libsimageis_jni.so
+   3333  100644 (1)      0      0   5930400 31-Dec-2008 15:00 libskia.so
+   3334  100644 (1)      0      0   205088 31-Dec-2008 15:00 libskmm.so
+   3335  100644 (1)      0      0    9808 31-Dec-2008 15:00 libskmm_helper.so
+   3336  100644 (1)      0      0   4824016 31-Dec-2008 15:00 libsmart_cropping.so
+   3337  100644 (1)      0      0    9872 31-Dec-2008 15:00 libsmartfocus_interface.so
+   3338  100644 (1)      0      0   190072 31-Dec-2008 15:00 libsmartfocusengine.so
+   3339  100644 (1)      0      0   1109424 31-Dec-2008 15:00 libsmata.so
+   3340  100644 (1)      0      0   326456 31-Dec-2008 15:00 libsnaace.so
+   3341  100644 (1)      0      0   158496 31-Dec-2008 15:00 libsnamrnb.so
+   3342  100644 (1)      0      0   118824 31-Dec-2008 15:00 libsnamrwb.so
+   3343  100644 (1)      0      0   18312 31-Dec-2008 15:00 libsoftkeymaster.so
+   3344  100644 (1)      0      0   137264 31-Dec-2008 15:00 libsoftkeymasterdevice.so
+   3345  100644 (1)      0      0   79296 31-Dec-2008 15:00 libsomp.so
+   3346  100644 (1)      0      0   14392 31-Dec-2008 15:00 libsomx263dsw.so
+   3347  100644 (1)      0      0   16384 31-Dec-2008 15:00 libsomx264dsw.so
+   3348  100644 (1)      0      0   16552 31-Dec-2008 15:00 libsomxaacd.so
+   3349  100644 (1)      0      0   10232 31-Dec-2008 15:00 libsomxaace.so
+   3350  100644 (1)      0      0   14512 31-Dec-2008 15:00 libsomxadpcmd.so
+   3351  100644 (1)      0      0   17456 31-Dec-2008 15:00 libsomxamrd.so
+   3352  100644 (1)      0      0   64896 31-Dec-2008 15:00 libsomxcmn.so
+   3353  100644 (1)      0      0   25952 31-Dec-2008 15:00 libsomxcore.so
+   3354  100644 (1)      0      0   15816 31-Dec-2008 15:00 libsomxflacd.so
+   3355  100644 (1)      0      0   22968 31-Dec-2008 15:00 libsomxhevcdsw.so
+   3356  100644 (1)      0      0   16776 31-Dec-2008 15:00 libsomxmp3d.so
+   3357  100644 (1)      0      0   11680 31-Dec-2008 15:00 libsomxmp43d.so
+   3358  100644 (1)      0      0   15504 31-Dec-2008 15:00 libsomxmp4vdsw.so
+   3359  100644 (1)      0      0   11496 31-Dec-2008 15:00 libsomxnaace.so
+   3360  100644 (1)      0      0   14376 31-Dec-2008 15:00 libsomxsr263d.so
+   3361  100644 (1)      0      0   13480 31-Dec-2008 15:00 libsomxvc1dsw.so
+   3362  100644 (1)      0      0   14240 31-Dec-2008 15:00 libsomxvp8d.so
+   3363  100644 (1)      0      0   16104 31-Dec-2008 15:00 libsomxwmad.so
+   3364  100644 (1)      0      0   13368 31-Dec-2008 15:00 libsomxwmv7d.so
+   3365  100644 (1)      0      0   13352 31-Dec-2008 15:00 libsomxwmv8d.so
+   3366  100644 (1)      0      0   18056 31-Dec-2008 15:00 libsonic.so
+   3367  100644 (1)      0      0   367520 31-Dec-2008 15:00 libsonivox.so
+   3368  100644 (1)      0      0   47192 31-Dec-2008 15:00 libsoundpool.so
+   3369  100644 (1)      0      0   75552 31-Dec-2008 15:00 libsoundtrigger.so
+   3370  100644 (1)      0      0   75480 31-Dec-2008 15:00 libsoundtriggerservice.so
+   3371  100644 (1)      0      0   30544 31-Dec-2008 15:00 libsparse.so
+   3372  100644 (1)      0      0   10720 31-Dec-2008 15:00 libspdkeygen.so
+   3373  100644 (1)      0      0   15520 31-Dec-2008 15:00 libspeexresampler.so
+   3374  100644 (1)      0      0   26016 31-Dec-2008 15:00 libspictrl.so
+   3375  100644 (1)      0      0   947264 31-Dec-2008 15:00 libsqlite.so
+   3376  100644 (1)      0      0   50824 31-Dec-2008 15:00 libsqlite_jni.so
+   3377  100644 (1)      0      0   251552 31-Dec-2008 15:00 libssl.so
+   3378  100644 (1)      0      0   2379208 31-Dec-2008 15:00 libstagefright.so
+   3379  100644 (1)      0      0   67288 31-Dec-2008 15:00 libstagefright_amrnb_common.so
+   3380  100644 (1)      0      0   42632 31-Dec-2008 15:00 libstagefright_avc_common.so
+   3381  100644 (1)      0      0    5696 31-Dec-2008 15:00 libstagefright_enc_common.so
+   3382  100644 (1)      0      0   137024 31-Dec-2008 15:00 libstagefright_foundation.so
+   3383  100644 (1)      0      0    9888 31-Dec-2008 15:00 libstagefright_http_support.so
+   3384  100644 (1)      0      0   288592 31-Dec-2008 15:00 libstagefright_omx.so
+   3385  100644 (1)      0      0   542944 31-Dec-2008 15:00 libstagefright_soft_aacdec.so
+   3386  100644 (1)      0      0   579288 31-Dec-2008 15:00 libstagefright_soft_aacenc.so
+   3387  100644 (1)      0      0   169816 31-Dec-2008 15:00 libstagefright_soft_amrdec.so
+   3388  100644 (1)      0      0   120536 31-Dec-2008 15:00 libstagefright_soft_amrnbenc.so
+   3389  100644 (1)      0      0   172256 31-Dec-2008 15:00 libstagefright_soft_amrwbenc.so
+   3390  100644 (1)      0      0   489176 31-Dec-2008 15:00 libstagefright_soft_avcdec.so
+   3391  100644 (1)      0      0   461864 31-Dec-2008 15:00 libstagefright_soft_avcenc.so
+   3392  100644 (1)      0      0   214760 31-Dec-2008 15:00 libstagefright_soft_flacenc.so
+   3393  100644 (1)      0      0   26328 31-Dec-2008 15:00 libstagefright_soft_g711dec.so
+   3394  100644 (1)      0      0   46992 31-Dec-2008 15:00 libstagefright_soft_gsmdec.so
+   3395  100644 (1)      0      0   423936 31-Dec-2008 15:00 libstagefright_soft_hevcdec.so
+   3396  100644 (1)      0      0   87768 31-Dec-2008 15:00 libstagefright_soft_mp3dec.so
+   3397  100644 (1)      0      0   141016 31-Dec-2008 15:00 libstagefright_soft_mpeg2dec.so
+   3398  100644 (1)      0      0   165592 31-Dec-2008 15:00 libstagefright_soft_mpeg4dec.so
+   3399  100644 (1)      0      0   210648 31-Dec-2008 15:00 libstagefright_soft_mpeg4enc.so
+   3400  100644 (1)      0      0   30424 31-Dec-2008 15:00 libstagefright_soft_opusdec.so
+   3401  100644 (1)      0      0   22232 31-Dec-2008 15:00 libstagefright_soft_rawdec.so
+   3402  100644 (1)      0      0   26328 31-Dec-2008 15:00 libstagefright_soft_vorbisdec.so
+   3403  100644 (1)      0      0   493360 31-Dec-2008 15:00 libstagefright_soft_vpxdec.so
+   3404  100644 (1)      0      0   689880 31-Dec-2008 15:00 libstagefright_soft_vpxenc.so
+   3405  100644 (1)      0      0   13984 31-Dec-2008 15:00 libstagefright_yuv.so
+   3406  100644 (1)      0      0    9944 31-Dec-2008 15:00 libstagefrighthw.so
+   3407  100644 (1)      0      0   13960 31-Dec-2008 15:00 libstdc++.so
+   3408  100644 (1)      0      0   2250848 31-Dec-2008 15:00 libsthmb.so
+   3409  100644 (1)      0      0   876968 31-Dec-2008 15:00 libstrongswan.so
+   3410  100644 (1)      0      0   440128 31-Dec-2008 15:00 libsurfaceflinger.so
+   3411  100644 (1)      0      0    9888 31-Dec-2008 15:00 libsurfaceflinger_ddmconnection.so
+   3412  100644 (1)      0      0   42784 31-Dec-2008 15:00 libsurfaceutil.so
+   3413  100644 (1)      0      0   18104 31-Dec-2008 15:00 libsuspend.so
+   3414  100644 (1)      0      0   153560 31-Dec-2008 15:00 libsxqk.so
+   3415  100644 (1)      0      0   96024 31-Dec-2008 15:00 libsxqk_skia.so
+   3416  100644 (1)      0      0   34760 31-Dec-2008 15:00 libsynaFpSensorTestNwd.so
+   3417  100644 (1)      0      0    5768 31-Dec-2008 15:00 libsync.so
+   3418  100644 (1)      0      0    5480 31-Dec-2008 15:00 libsyncmldm.so
+   3419  100644 (1)      0      0   42712 31-Dec-2008 15:00 libsysutils.so
+   3420  100644 (1)      0      0   52728 31-Dec-2008 15:00 libterrier.so
+   3421  100644 (1)      0      0   26480 31-Dec-2008 15:00 libtinyalsa.so
+   3422  100644 (1)      0      0   30528 31-Dec-2008 15:00 libtlc_comm.so
+   3423  100644 (1)      0      0   115080 31-Dec-2008 15:00 libtlc_direct_comm.so
+   3424  100644 (1)      0      0   67392 31-Dec-2008 15:00 libtlc_proxy_comm.so
+   3425  100644 (1)      0      0   67392 31-Dec-2008 15:00 libtlc_proxy_tui.so
+   3426  100644 (1)      0      0   18056 31-Dec-2008 15:00 libtlc_spay.so
+   3427  100644 (1)      0      0   13960 31-Dec-2008 15:00 libtlc_t2_ks_mi.so
+   3428  100644 (1)      0      0   13960 31-Dec-2008 15:00 libtlc_tima_atn.so
+   3429  100644 (1)      0      0   14104 31-Dec-2008 15:00 libtlc_tima_pkm.so
+   3430  100644 (1)      0      0   26248 31-Dec-2008 15:00 libtlc_tima_tui.so
+   3431  100644 (1)      0      0   133376 31-Dec-2008 15:00 libtlc_tz_ccm.so
+   3432  100644 (1)      0      0   30424 31-Dec-2008 15:00 libtlc_tz_dcm.so
+   3433  100644 (1)      0      0   42712 31-Dec-2008 15:00 libtlc_tz_esecomm.so
+   3434  100644 (1)      0      0    9872 31-Dec-2008 15:00 libtlc_tz_iccc.so
+   3435  100644 (1)      0      0   30344 31-Dec-2008 15:00 libtlc_tz_keystore.so
+   3436  100644 (1)      0      0   122712 31-Dec-2008 15:00 libtlcotp.so
+   3437  100644 (1)      0      0    9864 31-Dec-2008 15:00 libtzyfingr.so
+   3438  100644 (1)      0      0   30496 31-Dec-2008 15:00 libucsengine.so
+   3439  100644 (1)      0      0   26400 31-Dec-2008 15:00 libucsengineode.so
+   3440  100644 (1)      0      0   71480 31-Dec-2008 15:00 libui.so
+   3441  100644 (1)      0      0   14288 31-Dec-2008 15:00 libuibc.so
+   3442  100644 (1)      0      0   13960 31-Dec-2008 15:00 libuniapi.so
+   3443  100644 (1)      0      0   14520 31-Dec-2008 15:00 libuniplugin.so
+   3444  100644 (1)      0      0   112424 31-Dec-2008 15:00 libunwind.so
+   3445  100644 (1)      0      0   18056 31-Dec-2008 15:00 libusbhost.so
+   3446  100644 (1)      0      0   157496 31-Dec-2008 15:00 libutils.so
+   3447  100644 (1)      0      0   94864 31-Dec-2008 15:00 libuv.so
+   3448  100644 (1)      0      0   2041696 31-Dec-2008 15:00 libvdis_core.so
+   3449  100644 (1)      0      0    9944 31-Dec-2008 15:00 libvdis_interface.so
+   3450  100644 (1)      0      0   1311864 31-Dec-2008 15:00 libvideoeditor_M_za.so
+   3451  100644 (1)      0      0   121600 31-Dec-2008 15:00 libvideoeditor_jni_M_za.so
+   3452  100644 (1)      0      0   30424 31-Dec-2008 15:00 libvirtualdisplay.so
+   3453  100644 (1)      0      0   686096 31-Dec-2008 15:00 libvixl.so
+   3454  100644 (1)      0      0   121496 31-Dec-2008 15:00 libvorbisidec.so
+   3455  100644 (1)      0      0   31288 31-Dec-2008 15:00 libvtmanager.so
+   3456  100644 (1)      0      0   1837488 31-Dec-2008 15:00 libvtstack.so
+   3457  100644 (1)      0      0   124840 31-Dec-2008 15:00 libvulkan_sec.so
+   3458  100644 (1)      0      0   554808 31-Dec-2008 15:00 libwebrtc_audio_preprocessing.so
+   3459  100644 (1)      0      0    9944 31-Dec-2008 15:00 libwebviewchromium_loader.so
+   3460  100644 (1)      0      0   18136 31-Dec-2008 15:00 libwebviewchromium_plat_support.so
+   3461  100644 (1)      0      0   105664 31-Dec-2008 15:00 libwifi-service.so
+   3462  100644 (1)      0      0   304936 31-Dec-2008 15:00 libwilhelm.so
+   3463  100644 (1)      0      0   18064 31-Dec-2008 15:00 libwpa_client.so
+   3464  100644 (1)      0      0   50824 31-Dec-2008 15:00 libwrappergps.so
+   3465  100644 (1)      0      0   1428072 31-Dec-2008 15:00 libxml2.so
+   3466  100644 (1)      0      0   116536 31-Dec-2008 15:00 libz.so
+   3467   40755 (2)      0      0    4096 31-Dec-2008 15:00 omx
+   3479   40755 (2)      0      0    4096 31-Dec-2008 15:00 slocation
+   3481   40755 (2)      0      0    4096 31-Dec-2008 15:00 soundfx
+
+debugfs 1.47.2 (1-Jan-2025)
